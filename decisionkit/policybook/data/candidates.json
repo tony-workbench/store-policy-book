@@ -1,0 +1,2675 @@
+{
+ "notice": "Fictional store target list for testing. Not real stores.",
+ "dataset_version": "policybook-fictional-150-v1",
+ "rows": [
+  {
+   "name": "Alder Mill General Store",
+   "legal_entity": "Alder Mill General Store Retail LLC",
+   "official_domain": "alder-mill-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.alder-mill-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.alder-mill-general-store.example/terms",
+   "terms_snapshot": "terms/alder-mill-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Upland Mill Department Store",
+   "legal_entity": "Upland Mill Department Store Retail LLC",
+   "official_domain": "upland-mill-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.upland-mill-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.upland-mill-department-store.example/terms",
+   "terms_snapshot": "terms/upland-mill-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Umber Point General Store",
+   "legal_entity": "Umber Point General Store Retail LLC",
+   "official_domain": "umber-point-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.umber-point-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.umber-point-general-store.example/terms",
+   "terms_snapshot": "terms/umber-point-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Jade Crest Department Store",
+   "legal_entity": "Jade Crest Department Store Retail LLC",
+   "official_domain": "jade-crest-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.jade-crest-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.jade-crest-department-store.example/terms",
+   "terms_snapshot": "terms/jade-crest-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Linden Hearth General Store",
+   "legal_entity": "Linden Hearth General Store Retail LLC",
+   "official_domain": "linden-hearth-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.linden-hearth-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.linden-hearth-general-store.example/terms",
+   "terms_snapshot": "terms/linden-hearth-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Linden Hill Department Store",
+   "legal_entity": "Linden Hill Department Store Retail LLC",
+   "official_domain": "linden-hill-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.linden-hill-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.linden-hill-department-store.example/terms",
+   "terms_snapshot": "terms/linden-hill-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Umber Row Emporium",
+   "legal_entity": "Umber Row Emporium Retail LLC",
+   "official_domain": "umber-row-emporium.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.umber-row-emporium.example/help/returns"
+   ],
+   "terms_url": "https://www.umber-row-emporium.example/terms",
+   "terms_snapshot": "terms/umber-row-emporium.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Delta Meadow Department Store",
+   "legal_entity": "Delta Meadow Department Store Retail LLC",
+   "official_domain": "delta-meadow-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.delta-meadow-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.delta-meadow-department-store.example/terms",
+   "terms_snapshot": "terms/delta-meadow-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Zephyr Grove Emporium",
+   "legal_entity": "Zephyr Grove Emporium Retail LLC",
+   "official_domain": "zephyr-grove-emporium.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.zephyr-grove-emporium.example/help/returns"
+   ],
+   "terms_url": "https://www.zephyr-grove-emporium.example/terms",
+   "terms_snapshot": "terms/zephyr-grove-emporium.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Rivet Stone General Store",
+   "legal_entity": "Rivet Stone General Store Retail LLC",
+   "official_domain": "rivet-stone-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.rivet-stone-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.rivet-stone-general-store.example/terms",
+   "terms_snapshot": "terms/rivet-stone-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kestrel Harbor General Store",
+   "legal_entity": "Kestrel Harbor General Store Retail LLC",
+   "official_domain": "kestrel-harbor-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kestrel-harbor-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.kestrel-harbor-general-store.example/terms",
+   "terms_snapshot": "terms/kestrel-harbor-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Amber Stone Department Store",
+   "legal_entity": "Amber Stone Department Store Retail LLC",
+   "official_domain": "amber-stone-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.amber-stone-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.amber-stone-department-store.example/terms",
+   "terms_snapshot": "terms/amber-stone-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Wren Crest Emporium",
+   "legal_entity": "Wren Crest Emporium Retail LLC",
+   "official_domain": "wren-crest-emporium.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.wren-crest-emporium.example/help/returns"
+   ],
+   "terms_url": "https://www.wren-crest-emporium.example/terms",
+   "terms_snapshot": "terms/wren-crest-emporium.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Ember Field General Store",
+   "legal_entity": "Ember Field General Store Retail LLC",
+   "official_domain": "ember-field-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.ember-field-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.ember-field-general-store.example/terms",
+   "terms_snapshot": "terms/ember-field-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Willow Row Department Store",
+   "legal_entity": "Willow Row Department Store Retail LLC",
+   "official_domain": "willow-row-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.willow-row-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.willow-row-department-store.example/terms",
+   "terms_snapshot": "terms/willow-row-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Vale Point Department Store",
+   "legal_entity": "Vale Point Department Store Retail LLC",
+   "official_domain": "vale-point-department-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.vale-point-department-store.example/help/returns"
+   ],
+   "terms_url": "https://www.vale-point-department-store.example/terms",
+   "terms_snapshot": "terms/vale-point-department-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Maple Ridge Emporium",
+   "legal_entity": "Maple Ridge Emporium Retail LLC",
+   "official_domain": "maple-ridge-emporium.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.maple-ridge-emporium.example/help/returns"
+   ],
+   "terms_url": "https://www.maple-ridge-emporium.example/terms",
+   "terms_snapshot": "terms/maple-ridge-emporium.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Wren Lane General Store",
+   "legal_entity": "Wren Lane General Store Retail LLC",
+   "official_domain": "wren-lane-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.wren-lane-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.wren-lane-general-store.example/terms",
+   "terms_snapshot": "terms/wren-lane-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Umber Harbor Emporium",
+   "legal_entity": "Umber Harbor Emporium Retail LLC",
+   "official_domain": "umber-harbor-emporium.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.umber-harbor-emporium.example/help/returns"
+   ],
+   "terms_url": "https://www.umber-harbor-emporium.example/terms",
+   "terms_snapshot": "terms/umber-harbor-emporium.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kelp Point General Store",
+   "legal_entity": "Kelp Point General Store Retail LLC",
+   "official_domain": "kelp-point-general-store.example",
+   "category": "department",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kelp-point-general-store.example/help/returns"
+   ],
+   "terms_url": "https://www.kelp-point-general-store.example/terms",
+   "terms_snapshot": "terms/kelp-point-general-store.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Jade Row Electronics",
+   "legal_entity": "Jade Row Electronics Retail LLC",
+   "official_domain": "jade-row-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://jade-row-electronics-deals.example/returns"
+   ],
+   "terms_url": "https://www.jade-row-electronics.example/terms",
+   "terms_snapshot": "terms/jade-row-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Lumen Brook Digital",
+   "legal_entity": "Lumen Brook Digital Retail LLC",
+   "official_domain": "lumen-brook-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.lumen-brook-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.lumen-brook-digital.example/terms",
+   "terms_snapshot": "terms/lumen-brook-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Heron Hill Digital",
+   "legal_entity": "Heron Hill Digital Retail LLC",
+   "official_domain": "heron-hill-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.heron-hill-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.heron-hill-digital.example/terms",
+   "terms_snapshot": "terms/heron-hill-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Wren Spring Digital",
+   "legal_entity": "Wren Spring Digital Retail LLC",
+   "official_domain": "wren-spring-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://wren-spring-digital-deals.example/returns"
+   ],
+   "terms_url": "https://www.wren-spring-digital.example/terms",
+   "terms_snapshot": "terms/wren-spring-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Peak Electronics",
+   "legal_entity": "Yarrow Peak Electronics Retail LLC",
+   "official_domain": "yarrow-peak-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-peak-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.yarrow-peak-electronics.example/terms",
+   "terms_snapshot": "terms/yarrow-peak-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Meadow Electronics",
+   "legal_entity": "Iris Meadow Electronics Retail LLC",
+   "official_domain": "iris-meadow-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-meadow-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-meadow-electronics.example/terms",
+   "terms_snapshot": "terms/iris-meadow-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Trail Digital",
+   "legal_entity": "Iris Trail Digital Retail LLC",
+   "official_domain": "iris-trail-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-trail-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-trail-digital.example/terms",
+   "terms_snapshot": "terms/iris-trail-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Opal Grove Electronics",
+   "legal_entity": "Opal Grove Electronics Retail LLC",
+   "official_domain": "opal-grove-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.opal-grove-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.opal-grove-electronics.example/terms",
+   "terms_snapshot": "terms/opal-grove-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Upland Hearth Electronics",
+   "legal_entity": "Upland Hearth Electronics Retail LLC",
+   "official_domain": "upland-hearth-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.upland-hearth-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.upland-hearth-electronics.example/terms",
+   "terms_snapshot": "terms/upland-hearth-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Nimbus Trail Electronics",
+   "legal_entity": "Nimbus Trail Electronics Retail LLC",
+   "official_domain": "nimbus-trail-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.nimbus-trail-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.nimbus-trail-electronics.example/terms",
+   "terms_snapshot": "terms/nimbus-trail-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Garnet Grove Electronics",
+   "legal_entity": "Garnet Grove Electronics Retail LLC",
+   "official_domain": "garnet-grove-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.garnet-grove-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.garnet-grove-electronics.example/terms",
+   "terms_snapshot": "terms/garnet-grove-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Fable Bridge Tech",
+   "legal_entity": "Fable Bridge Tech Retail LLC",
+   "official_domain": "fable-bridge-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.fable-bridge-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.fable-bridge-tech.example/terms",
+   "terms_snapshot": "terms/fable-bridge-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Opal Hearth Digital",
+   "legal_entity": "Opal Hearth Digital Retail LLC",
+   "official_domain": "opal-hearth-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.opal-hearth-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.opal-hearth-digital.example/terms",
+   "terms_snapshot": "terms/opal-hearth-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Opal Hill Digital",
+   "legal_entity": "Opal Hill Digital Retail LLC",
+   "official_domain": "opal-hill-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.opal-hill-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.opal-hill-digital.example/terms",
+   "terms_snapshot": "terms/opal-hill-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Garnet Spring Tech",
+   "legal_entity": "Garnet Spring Tech Retail LLC",
+   "official_domain": "garnet-spring-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.garnet-spring-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.garnet-spring-tech.example/terms",
+   "terms_snapshot": "terms/garnet-spring-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kestrel Trail Electronics",
+   "legal_entity": "Kestrel Trail Electronics Retail LLC",
+   "official_domain": "kestrel-trail-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kestrel-trail-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.kestrel-trail-electronics.example/terms",
+   "terms_snapshot": "terms/kestrel-trail-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Delta Bridge Tech",
+   "legal_entity": "Delta Bridge Tech Retail LLC",
+   "official_domain": "delta-bridge-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.delta-bridge-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.delta-bridge-tech.example/terms",
+   "terms_snapshot": "terms/delta-bridge-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Quarry Row Digital",
+   "legal_entity": "Quarry Row Digital Retail LLC",
+   "official_domain": "quarry-row-digital.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.quarry-row-digital.example/help/returns"
+   ],
+   "terms_url": "https://www.quarry-row-digital.example/terms",
+   "terms_snapshot": "terms/quarry-row-digital.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Maple Brook Tech",
+   "legal_entity": "Maple Brook Tech Retail LLC",
+   "official_domain": "maple-brook-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.maple-brook-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.maple-brook-tech.example/terms",
+   "terms_snapshot": "terms/maple-brook-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Opal Gate Tech",
+   "legal_entity": "Opal Gate Tech Retail LLC",
+   "official_domain": "opal-gate-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.opal-gate-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.opal-gate-tech.example/terms",
+   "terms_snapshot": "terms/opal-gate-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Hearth Electronics",
+   "legal_entity": "Iris Hearth Electronics Retail LLC",
+   "official_domain": "iris-hearth-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-hearth-electronics.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-hearth-electronics.example/terms",
+   "terms_snapshot": "terms/iris-hearth-electronics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Thistle Brook Tech",
+   "legal_entity": "Thistle Brook Tech Retail LLC",
+   "official_domain": "thistle-brook-tech.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.thistle-brook-tech.example/help/returns"
+   ],
+   "terms_url": "https://www.thistle-brook-tech.example/terms",
+   "terms_snapshot": "terms/thistle-brook-tech.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Dune Peak Apparel",
+   "legal_entity": "Dune Peak Apparel Retail LLC",
+   "official_domain": "dune-peak-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.dune-peak-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.dune-peak-apparel.example/terms",
+   "terms_snapshot": "terms/dune-peak-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Prairie Harbor Clothing Co",
+   "legal_entity": "Prairie Harbor Clothing Co Retail LLC",
+   "official_domain": "prairie-harbor-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.prairie-harbor-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.prairie-harbor-clothing-co.example/terms",
+   "terms_snapshot": "terms/prairie-harbor-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Hollow Spring Clothing Co",
+   "legal_entity": "Hollow Spring Clothing Co Retail LLC",
+   "official_domain": "hollow-spring-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.hollow-spring-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.hollow-spring-clothing-co.example/terms",
+   "terms_snapshot": "terms/hollow-spring-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Ember Bay Clothing Co",
+   "legal_entity": "Ember Bay Clothing Co Retail LLC",
+   "official_domain": "ember-bay-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.ember-bay-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.ember-bay-clothing-co.example/terms",
+   "terms_snapshot": "terms/ember-bay-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Indigo Gate Outfitters",
+   "legal_entity": "Indigo Gate Outfitters Retail LLC",
+   "official_domain": "indigo-gate-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.indigo-gate-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.indigo-gate-outfitters.example/terms",
+   "terms_snapshot": "terms/indigo-gate-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Pebble Harbor Clothing Co",
+   "legal_entity": "Pebble Harbor Clothing Co Retail LLC",
+   "official_domain": "pebble-harbor-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.pebble-harbor-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.pebble-harbor-clothing-co.example/terms",
+   "terms_snapshot": "terms/pebble-harbor-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Birch Crest Apparel",
+   "legal_entity": "Birch Crest Apparel Retail LLC",
+   "official_domain": "birch-crest-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.birch-crest-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.birch-crest-apparel.example/terms",
+   "terms_snapshot": "terms/birch-crest-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Elm Grove Clothing Co",
+   "legal_entity": "Elm Grove Clothing Co Retail LLC",
+   "official_domain": "elm-grove-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.elm-grove-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.elm-grove-clothing-co.example/terms",
+   "terms_snapshot": "terms/elm-grove-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Rivet Grove Clothing Co",
+   "legal_entity": "Rivet Grove Clothing Co Retail LLC",
+   "official_domain": "rivet-grove-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.rivet-grove-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.rivet-grove-clothing-co.example/terms",
+   "terms_snapshot": "terms/rivet-grove-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Basalt Crest Clothing Co",
+   "legal_entity": "Basalt Crest Clothing Co Retail LLC",
+   "official_domain": "basalt-crest-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.basalt-crest-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.basalt-crest-clothing-co.example/terms",
+   "terms_snapshot": "terms/basalt-crest-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Saffron Hearth Outfitters",
+   "legal_entity": "Saffron Hearth Outfitters Retail LLC",
+   "official_domain": "saffron-hearth-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.saffron-hearth-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.saffron-hearth-outfitters.example/terms",
+   "terms_snapshot": "terms/saffron-hearth-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Heron Meadow Apparel",
+   "legal_entity": "Heron Meadow Apparel Retail LLC",
+   "official_domain": "heron-meadow-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.heron-meadow-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.heron-meadow-apparel.example/terms",
+   "terms_snapshot": "terms/heron-meadow-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Zephyr Mill Outfitters",
+   "legal_entity": "Zephyr Mill Outfitters Retail LLC",
+   "official_domain": "zephyr-mill-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.zephyr-mill-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.zephyr-mill-outfitters.example/terms",
+   "terms_snapshot": "terms/zephyr-mill-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Juniper Bay Apparel",
+   "legal_entity": "Juniper Bay Apparel Retail LLC",
+   "official_domain": "juniper-bay-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.juniper-bay-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.juniper-bay-apparel.example/terms",
+   "terms_snapshot": "terms/juniper-bay-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Fern Gate Apparel",
+   "legal_entity": "Fern Gate Apparel Retail LLC",
+   "official_domain": "fern-gate-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.fern-gate-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.fern-gate-apparel.example/terms",
+   "terms_snapshot": "terms/fern-gate-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Heron Trail Outfitters",
+   "legal_entity": "Heron Trail Outfitters Retail LLC",
+   "official_domain": "heron-trail-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.heron-trail-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.heron-trail-outfitters.example/terms",
+   "terms_snapshot": "terms/heron-trail-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Umber Bridge Clothing Co",
+   "legal_entity": "Umber Bridge Clothing Co Retail LLC",
+   "official_domain": "umber-bridge-clothing-co.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.umber-bridge-clothing-co.example/help/returns"
+   ],
+   "terms_url": "https://www.umber-bridge-clothing-co.example/terms",
+   "terms_snapshot": "terms/umber-bridge-clothing-co.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Granite Hearth Apparel",
+   "legal_entity": "Granite Hearth Apparel Retail LLC",
+   "official_domain": "granite-hearth-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.granite-hearth-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.granite-hearth-apparel.example/terms",
+   "terms_snapshot": "terms/granite-hearth-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Verdant Crest Apparel",
+   "legal_entity": "Verdant Crest Apparel Retail LLC",
+   "official_domain": "verdant-crest-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.verdant-crest-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.verdant-crest-apparel.example/terms",
+   "terms_snapshot": "terms/verdant-crest-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Ember Mill Apparel",
+   "legal_entity": "Ember Mill Apparel Retail LLC",
+   "official_domain": "ember-mill-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.ember-mill-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.ember-mill-apparel.example/terms",
+   "terms_snapshot": "terms/ember-mill-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Verdant Gate Outfitters",
+   "legal_entity": "Verdant Gate Outfitters Retail LLC",
+   "official_domain": "verdant-gate-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.verdant-gate-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.verdant-gate-outfitters.example/terms",
+   "terms_snapshot": "terms/verdant-gate-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Upland Crest Apparel",
+   "legal_entity": "Upland Crest Apparel Retail LLC",
+   "official_domain": "upland-crest-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.upland-crest-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.upland-crest-apparel.example/terms",
+   "terms_snapshot": "terms/upland-crest-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Fern Row Outfitters",
+   "legal_entity": "Fern Row Outfitters Retail LLC",
+   "official_domain": "fern-row-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.fern-row-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.fern-row-outfitters.example/terms",
+   "terms_snapshot": "terms/fern-row-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Tidal Ridge Outfitters",
+   "legal_entity": "Tidal Ridge Outfitters Retail LLC",
+   "official_domain": "tidal-ridge-outfitters.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.tidal-ridge-outfitters.example/help/returns"
+   ],
+   "terms_url": "https://www.tidal-ridge-outfitters.example/terms",
+   "terms_snapshot": "terms/tidal-ridge-outfitters.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Prairie Meadow Apparel",
+   "legal_entity": "Prairie Meadow Apparel Retail LLC",
+   "official_domain": "prairie-meadow-apparel.example",
+   "category": "apparel",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.prairie-meadow-apparel.example/help/returns"
+   ],
+   "terms_url": "https://www.prairie-meadow-apparel.example/terms",
+   "terms_snapshot": "terms/prairie-meadow-apparel.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Tidal Harbor Home",
+   "legal_entity": "Tidal Harbor Home Retail LLC",
+   "official_domain": "tidal-harbor-home.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://tidal-harbor-home-returns-help.example/policy",
+    "https://www.tidal-harbor-home.example/help/returns"
+   ],
+   "terms_url": "https://www.tidal-harbor-home.example/terms",
+   "terms_snapshot": "terms/tidal-harbor-home.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Slate Hearth Furnishings",
+   "legal_entity": "Slate Hearth Furnishings Retail LLC",
+   "official_domain": "slate-hearth-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.slate-hearth-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.slate-hearth-furnishings.example/terms",
+   "terms_snapshot": "terms/slate-hearth-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Nimbus Point Furnishings",
+   "legal_entity": "Nimbus Point Furnishings Retail LLC",
+   "official_domain": "nimbus-point-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.nimbus-point-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.nimbus-point-furnishings.example/terms",
+   "terms_snapshot": "terms/nimbus-point-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Birch Trail Living",
+   "legal_entity": "Birch Trail Living Retail LLC",
+   "official_domain": "birch-trail-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.birch-trail-living.example/help/returns"
+   ],
+   "terms_url": "https://www.birch-trail-living.example/terms",
+   "terms_snapshot": "terms/birch-trail-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Saffron Harbor Home",
+   "legal_entity": "Saffron Harbor Home Retail LLC",
+   "official_domain": "saffron-harbor-home.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.saffron-harbor-home.example/help/returns"
+   ],
+   "terms_url": "https://www.saffron-harbor-home.example/terms",
+   "terms_snapshot": "terms/saffron-harbor-home.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Spring Living",
+   "legal_entity": "Yarrow Spring Living Retail LLC",
+   "official_domain": "yarrow-spring-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-spring-living.example/help/returns"
+   ],
+   "terms_url": "https://www.yarrow-spring-living.example/terms",
+   "terms_snapshot": "terms/yarrow-spring-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Row Furnishings",
+   "legal_entity": "Iris Row Furnishings Retail LLC",
+   "official_domain": "iris-row-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-row-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-row-furnishings.example/terms",
+   "terms_snapshot": "terms/iris-row-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Basalt Hearth Living",
+   "legal_entity": "Basalt Hearth Living Retail LLC",
+   "official_domain": "basalt-hearth-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.basalt-hearth-living.example/help/returns"
+   ],
+   "terms_url": "https://www.basalt-hearth-living.example/terms",
+   "terms_snapshot": "terms/basalt-hearth-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kelp Brook Furnishings",
+   "legal_entity": "Kelp Brook Furnishings Retail LLC",
+   "official_domain": "kelp-brook-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kelp-brook-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.kelp-brook-furnishings.example/terms",
+   "terms_snapshot": "terms/kelp-brook-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Coral Ridge Living",
+   "legal_entity": "Coral Ridge Living Retail LLC",
+   "official_domain": "coral-ridge-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.coral-ridge-living.example/help/returns"
+   ],
+   "terms_url": "https://www.coral-ridge-living.example/terms",
+   "terms_snapshot": "terms/coral-ridge-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Quill Spring Living",
+   "legal_entity": "Quill Spring Living Retail LLC",
+   "official_domain": "quill-spring-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://quill-spring-living-returns-help.example/policy",
+    "https://www.quill-spring-living.example/help/returns"
+   ],
+   "terms_url": "https://www.quill-spring-living.example/terms",
+   "terms_snapshot": "terms/quill-spring-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Grove Furnishings",
+   "legal_entity": "Yarrow Grove Furnishings Retail LLC",
+   "official_domain": "yarrow-grove-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-grove-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.yarrow-grove-furnishings.example/terms",
+   "terms_snapshot": "terms/yarrow-grove-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "North Hill Home",
+   "legal_entity": "North Hill Home Retail LLC",
+   "official_domain": "north-hill-home.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.north-hill-home.example/help/returns"
+   ],
+   "terms_url": "https://www.north-hill-home.example/terms",
+   "terms_snapshot": "terms/north-hill-home.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kestrel Peak Furnishings",
+   "legal_entity": "Kestrel Peak Furnishings Retail LLC",
+   "official_domain": "kestrel-peak-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kestrel-peak-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.kestrel-peak-furnishings.example/terms",
+   "terms_snapshot": "terms/kestrel-peak-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Juniper Mill Living",
+   "legal_entity": "Juniper Mill Living Retail LLC",
+   "official_domain": "juniper-mill-living.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.juniper-mill-living.example/help/returns"
+   ],
+   "terms_url": "https://www.juniper-mill-living.example/terms",
+   "terms_snapshot": "terms/juniper-mill-living.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Delta Ridge Home",
+   "legal_entity": "Delta Ridge Home Retail LLC",
+   "official_domain": "delta-ridge-home.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.delta-ridge-home.example/help/returns"
+   ],
+   "terms_url": "https://www.delta-ridge-home.example/terms",
+   "terms_snapshot": "terms/delta-ridge-home.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Jade Hill Home",
+   "legal_entity": "Jade Hill Home Retail LLC",
+   "official_domain": "jade-hill-home.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.jade-hill-home.example/help/returns"
+   ],
+   "terms_url": "https://www.jade-hill-home.example/terms",
+   "terms_snapshot": "terms/jade-hill-home.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Upland Hill Furnishings",
+   "legal_entity": "Upland Hill Furnishings Retail LLC",
+   "official_domain": "upland-hill-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.upland-hill-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.upland-hill-furnishings.example/terms",
+   "terms_snapshot": "terms/upland-hill-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Indigo Hill Furnishings",
+   "legal_entity": "Indigo Hill Furnishings Retail LLC",
+   "official_domain": "indigo-hill-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.indigo-hill-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.indigo-hill-furnishings.example/terms",
+   "terms_snapshot": "terms/indigo-hill-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Tidal Peak Furnishings",
+   "legal_entity": "Tidal Peak Furnishings Retail LLC",
+   "official_domain": "tidal-peak-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.tidal-peak-furnishings.example/help/returns"
+   ],
+   "terms_url": "https://www.tidal-peak-furnishings.example/terms",
+   "terms_snapshot": "terms/tidal-peak-furnishings.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Delta Point Market",
+   "legal_entity": "Delta Point Market Retail LLC",
+   "official_domain": "delta-point-market.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.delta-point-market.example/help/returns"
+   ],
+   "terms_url": "https://www.delta-point-market.example/terms",
+   "terms_snapshot": "terms/delta-point-market.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Juniper Peak Bazaar",
+   "legal_entity": "Juniper Peak Bazaar Retail LLC",
+   "official_domain": "juniper-peak-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.juniper-peak-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.juniper-peak-bazaar.example/terms",
+   "terms_snapshot": "terms/juniper-peak-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Thistle Hill Market",
+   "legal_entity": "Thistle Hill Market Retail LLC",
+   "official_domain": "thistle-hill-market.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.thistle-hill-market.example/help/returns"
+   ],
+   "terms_url": "https://www.thistle-hill-market.example/terms",
+   "terms_snapshot": "terms/thistle-hill-market.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kelp Lane Market",
+   "legal_entity": "Kelp Lane Market Retail LLC",
+   "official_domain": "kelp-lane-market.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.kelp-lane-market.example/help/returns"
+   ],
+   "terms_url": "https://www.kelp-lane-market.example/terms",
+   "terms_snapshot": "terms/kelp-lane-market.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Orchard Bay Bazaar",
+   "legal_entity": "Orchard Bay Bazaar Retail LLC",
+   "official_domain": "orchard-bay-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.orchard-bay-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.orchard-bay-bazaar.example/terms",
+   "terms_snapshot": "terms/orchard-bay-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Heron Peak Bazaar",
+   "legal_entity": "Heron Peak Bazaar Retail LLC",
+   "official_domain": "heron-peak-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.heron-peak-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.heron-peak-bazaar.example/terms",
+   "terms_snapshot": "terms/heron-peak-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Basalt Point Exchange",
+   "legal_entity": "Basalt Point Exchange Retail LLC",
+   "official_domain": "basalt-point-exchange.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.basalt-point-exchange.example/help/returns"
+   ],
+   "terms_url": "https://www.basalt-point-exchange.example/terms",
+   "terms_snapshot": "terms/basalt-point-exchange.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Maple Bay Bazaar",
+   "legal_entity": "Maple Bay Bazaar Retail LLC",
+   "official_domain": "maple-bay-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.maple-bay-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.maple-bay-bazaar.example/terms",
+   "terms_snapshot": "terms/maple-bay-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Alder Lane Exchange",
+   "legal_entity": "Alder Lane Exchange Retail LLC",
+   "official_domain": "alder-lane-exchange.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.alder-lane-exchange.example/help/returns"
+   ],
+   "terms_url": "https://www.alder-lane-exchange.example/terms",
+   "terms_snapshot": "terms/alder-lane-exchange.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Upland Hill Furnishings Online",
+   "legal_entity": "Upland Hill Furnishings Online Holdings Inc",
+   "official_domain": "UPLAND-HILL-FURNISHINGS.EXAMPLE",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.upland-hill-furnishings.example/help/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Moss Mill Market",
+   "legal_entity": "Moss Mill Market Retail LLC",
+   "official_domain": "moss-mill-market.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.moss-mill-market.example/help/returns"
+   ],
+   "terms_url": "https://www.moss-mill-market.example/terms",
+   "terms_snapshot": "terms/moss-mill-market.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Amber Lane Exchange",
+   "legal_entity": "Amber Lane Exchange Retail LLC",
+   "official_domain": "amber-lane-exchange.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.amber-lane-exchange.example/help/returns"
+   ],
+   "terms_url": "https://www.amber-lane-exchange.example/terms",
+   "terms_snapshot": "terms/amber-lane-exchange.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Slate Hearth Furnishings Outlet",
+   "legal_entity": "SLATE HEARTH FURNISHINGS RETAIL, L.L.C.",
+   "official_domain": "outlet-slate-hearth-furnishings.example",
+   "category": "home",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.outlet-slate-hearth-furnishings.example/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Opal Peak Bazaar",
+   "legal_entity": "Opal Peak Bazaar Retail LLC",
+   "official_domain": "opal-peak-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.opal-peak-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.opal-peak-bazaar.example/terms",
+   "terms_snapshot": "terms/opal-peak-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Orchard Lane Market",
+   "legal_entity": "Orchard Lane Market Retail LLC",
+   "official_domain": "orchard-lane-market.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.orchard-lane-market.example/help/returns"
+   ],
+   "terms_url": "https://www.orchard-lane-market.example/terms",
+   "terms_snapshot": "terms/orchard-lane-market.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Orchard Trail Exchange",
+   "legal_entity": "Orchard Trail Exchange Retail LLC",
+   "official_domain": "orchard-trail-exchange.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.orchard-trail-exchange.example/help/returns"
+   ],
+   "terms_url": "https://www.orchard-trail-exchange.example/terms",
+   "terms_snapshot": "terms/orchard-trail-exchange.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Mill Bazaar",
+   "legal_entity": "Iris Mill Bazaar Retail LLC",
+   "official_domain": "iris-mill-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-mill-bazaar.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-mill-bazaar.example/terms",
+   "terms_snapshot": "terms/iris-mill-bazaar.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Wren Meadow Pantry",
+   "legal_entity": "Wren Meadow Pantry Retail LLC",
+   "official_domain": "wren-meadow-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.wren-meadow-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.wren-meadow-pantry.example/terms",
+   "terms_snapshot": "terms/wren-meadow-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Slate Gate Grocers",
+   "legal_entity": "Slate Gate Grocers Retail LLC",
+   "official_domain": "slate-gate-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.slate-gate-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.slate-gate-grocers.example/terms",
+   "terms_snapshot": "terms/slate-gate-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Prairie Brook Grocers",
+   "legal_entity": "Prairie Brook Grocers Retail LLC",
+   "official_domain": "prairie-brook-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.prairie-brook-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.prairie-brook-grocers.example/terms",
+   "terms_snapshot": "terms/prairie-brook-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Amber Mill Grocers",
+   "legal_entity": "Amber Mill Grocers Retail LLC",
+   "official_domain": "amber-mill-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.amber-mill-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.amber-mill-grocers.example/terms",
+   "terms_snapshot": "terms/amber-mill-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Rivet Harbor Foods",
+   "legal_entity": "Rivet Harbor Foods Retail LLC",
+   "official_domain": "rivet-harbor-foods.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.rivet-harbor-foods.example/help/returns"
+   ],
+   "terms_url": "https://www.rivet-harbor-foods.example/terms",
+   "terms_snapshot": "terms/rivet-harbor-foods.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Alder Ridge Grocers",
+   "legal_entity": "Alder Ridge Grocers Retail LLC",
+   "official_domain": "alder-ridge-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.alder-ridge-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.alder-ridge-grocers.example/terms",
+   "terms_snapshot": "terms/alder-ridge-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Kestrel Stone Pantry",
+   "legal_entity": "Kestrel Stone Pantry Retail LLC",
+   "official_domain": "kestrel-stone-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.kestrel-stone-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.kestrel-stone-pantry.example/terms",
+   "terms_snapshot": "terms/kestrel-stone-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Fable Stone Pantry",
+   "legal_entity": "Fable Stone Pantry Retail LLC",
+   "official_domain": "fable-stone-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.fable-stone-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.fable-stone-pantry.example/terms",
+   "terms_snapshot": "terms/fable-stone-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Bay Pantry",
+   "legal_entity": "Yarrow Bay Pantry Retail LLC",
+   "official_domain": "yarrow-bay-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-bay-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.yarrow-bay-pantry.example/terms",
+   "terms_snapshot": "terms/yarrow-bay-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Juniper Field Grocers",
+   "legal_entity": "Juniper Field Grocers Retail LLC",
+   "official_domain": "juniper-field-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.juniper-field-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.juniper-field-grocers.example/terms",
+   "terms_snapshot": "terms/juniper-field-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Indigo Row Pantry",
+   "legal_entity": "Indigo Row Pantry Retail LLC",
+   "official_domain": "indigo-row-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.indigo-row-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.indigo-row-pantry.example/terms",
+   "terms_snapshot": "terms/indigo-row-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Iris Spring Pantry",
+   "legal_entity": "Iris Spring Pantry Retail LLC",
+   "official_domain": "iris-spring-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.iris-spring-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.iris-spring-pantry.example/terms",
+   "terms_snapshot": "terms/iris-spring-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Delta Crest Grocers",
+   "legal_entity": "Delta Crest Grocers Retail LLC",
+   "official_domain": "delta-crest-grocers.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.delta-crest-grocers.example/help/returns"
+   ],
+   "terms_url": "https://www.delta-crest-grocers.example/terms",
+   "terms_snapshot": "terms/delta-crest-grocers.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Alder Harbor Pantry",
+   "legal_entity": "Alder Harbor Pantry Retail LLC",
+   "official_domain": "alder-harbor-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.alder-harbor-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.alder-harbor-pantry.example/terms",
+   "terms_snapshot": "terms/alder-harbor-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Birch Point Pantry",
+   "legal_entity": "Birch Point Pantry Retail LLC",
+   "official_domain": "birch-point-pantry.example",
+   "category": "grocery",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.birch-point-pantry.example/help/returns"
+   ],
+   "terms_url": "https://www.birch-point-pantry.example/terms",
+   "terms_snapshot": "terms/birch-point-pantry.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Nimbus Stone Books",
+   "legal_entity": "Nimbus Stone Books Retail LLC",
+   "official_domain": "nimbus-stone-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.nimbus-stone-books.example/help/returns"
+   ],
+   "terms_url": "https://www.nimbus-stone-books.example/terms",
+   "terms_snapshot": "terms/nimbus-stone-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Basalt Spring Sports",
+   "legal_entity": "Basalt Spring Sports Retail LLC",
+   "official_domain": "basalt-spring-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.basalt-spring-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.basalt-spring-sports.example/terms",
+   "terms_snapshot": "terms/basalt-spring-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Tidal Trail Hobby Shop",
+   "legal_entity": "Tidal Trail Hobby Shop Retail LLC",
+   "official_domain": "tidal-trail-hobby-shop.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.tidal-trail-hobby-shop.example/help/returns"
+   ],
+   "terms_url": "https://www.tidal-trail-hobby-shop.example/terms",
+   "terms_snapshot": "terms/tidal-trail-hobby-shop.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Granite Hill Books",
+   "legal_entity": "Granite Hill Books Retail LLC",
+   "official_domain": "granite-hill-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.granite-hill-books.example/help/returns"
+   ],
+   "terms_url": "https://www.granite-hill-books.example/terms",
+   "terms_snapshot": "terms/granite-hill-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Saffron Brook Books",
+   "legal_entity": "Saffron Brook Books Retail LLC",
+   "official_domain": "saffron-brook-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.saffron-brook-books.example/help/returns"
+   ],
+   "terms_url": "https://www.saffron-brook-books.example/terms",
+   "terms_snapshot": "terms/saffron-brook-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Orchard Hearth Books",
+   "legal_entity": "Orchard Hearth Books Retail LLC",
+   "official_domain": "orchard-hearth-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.orchard-hearth-books.example/help/returns"
+   ],
+   "terms_url": "https://www.orchard-hearth-books.example/terms",
+   "terms_snapshot": "terms/orchard-hearth-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Lumen Meadow Books",
+   "legal_entity": "Lumen Meadow Books Retail LLC",
+   "official_domain": "lumen-meadow-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.lumen-meadow-books.example/help/returns"
+   ],
+   "terms_url": "https://www.lumen-meadow-books.example/terms",
+   "terms_snapshot": "terms/lumen-meadow-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Slate Point Books",
+   "legal_entity": "Slate Point Books Retail LLC",
+   "official_domain": "slate-point-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.slate-point-books.example/help/returns"
+   ],
+   "terms_url": "https://www.slate-point-books.example/terms",
+   "terms_snapshot": "terms/slate-point-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Linden Field Sports",
+   "legal_entity": "Linden Field Sports Retail LLC",
+   "official_domain": "linden-field-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.linden-field-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.linden-field-sports.example/terms",
+   "terms_snapshot": "terms/linden-field-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Hollow Ridge Books",
+   "legal_entity": "Hollow Ridge Books Retail LLC",
+   "official_domain": "hollow-ridge-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.hollow-ridge-books.example/help/returns"
+   ],
+   "terms_url": "https://www.hollow-ridge-books.example/terms",
+   "terms_snapshot": "terms/hollow-ridge-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Saffron Bay Books",
+   "legal_entity": "Saffron Bay Books Retail LLC",
+   "official_domain": "saffron-bay-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.saffron-bay-books.example/help/returns"
+   ],
+   "terms_url": "https://www.saffron-bay-books.example/terms",
+   "terms_snapshot": "terms/saffron-bay-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Russet Hill Books",
+   "legal_entity": "Russet Hill Books Retail LLC",
+   "official_domain": "russet-hill-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.russet-hill-books.example/help/returns"
+   ],
+   "terms_url": "https://www.russet-hill-books.example/terms",
+   "terms_snapshot": "terms/russet-hill-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Slate Point Books Outlet",
+   "legal_entity": "SLATE POINT BOOKS RETAIL, L.L.C.",
+   "official_domain": "outlet-slate-point-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.outlet-slate-point-books.example/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Umber Hill Sports",
+   "legal_entity": "Umber Hill Sports Retail LLC",
+   "official_domain": "umber-hill-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.umber-hill-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.umber-hill-sports.example/terms",
+   "terms_snapshot": "terms/umber-hill-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Russet Meadow Sports",
+   "legal_entity": "Russet Meadow Sports Retail LLC",
+   "official_domain": "russet-meadow-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.russet-meadow-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.russet-meadow-sports.example/terms",
+   "terms_snapshot": "terms/russet-meadow-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Gate Books",
+   "legal_entity": "Yarrow Gate Books Retail LLC",
+   "official_domain": "yarrow-gate-books.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-gate-books.example/help/returns"
+   ],
+   "terms_url": "https://www.yarrow-gate-books.example/terms",
+   "terms_snapshot": "terms/yarrow-gate-books.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Orchard Bay Bazaar Outlet",
+   "legal_entity": "ORCHARD BAY BAZAAR RETAIL, L.L.C.",
+   "official_domain": "outlet-orchard-bay-bazaar.example",
+   "category": "marketplace",
+   "region": "US",
+   "channels": [
+    "online"
+   ],
+   "policy_url_candidates": [
+    "https://www.outlet-orchard-bay-bazaar.example/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Linden Brook Hobby Shop",
+   "legal_entity": "Linden Brook Hobby Shop Retail LLC",
+   "official_domain": "linden-brook-hobby-shop.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.linden-brook-hobby-shop.example/help/returns"
+   ],
+   "terms_url": "https://www.linden-brook-hobby-shop.example/terms",
+   "terms_snapshot": "terms/linden-brook-hobby-shop.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Yarrow Gate Books Online",
+   "legal_entity": "Yarrow Gate Books Online Holdings Inc",
+   "official_domain": "YARROW-GATE-BOOKS.EXAMPLE",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.yarrow-gate-books.example/help/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Quarry Ridge Sports",
+   "legal_entity": "Quarry Ridge Sports Retail LLC",
+   "official_domain": "quarry-ridge-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.quarry-ridge-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.quarry-ridge-sports.example/terms",
+   "terms_snapshot": "terms/quarry-ridge-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Pebble Bridge Sports",
+   "legal_entity": "Pebble Bridge Sports Retail LLC",
+   "official_domain": "pebble-bridge-sports.example",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.pebble-bridge-sports.example/help/returns"
+   ],
+   "terms_url": "https://www.pebble-bridge-sports.example/terms",
+   "terms_snapshot": "terms/pebble-bridge-sports.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Willow Stone Beauty",
+   "legal_entity": "Willow Stone Beauty Retail LLC",
+   "official_domain": "willow-stone-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.willow-stone-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.willow-stone-beauty.example/terms",
+   "terms_snapshot": "terms/willow-stone-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Coral Stone Cosmetics",
+   "legal_entity": "Coral Stone Cosmetics Retail LLC",
+   "official_domain": "coral-stone-cosmetics.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://coral-stone-cosmetics-returns-help.example/policy",
+    "https://www.coral-stone-cosmetics.example/help/returns"
+   ],
+   "terms_url": "https://www.coral-stone-cosmetics.example/terms",
+   "terms_snapshot": "terms/coral-stone-cosmetics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Willow Trail Beauty",
+   "legal_entity": "Willow Trail Beauty Retail LLC",
+   "official_domain": "willow-trail-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.willow-trail-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.willow-trail-beauty.example/terms",
+   "terms_snapshot": "terms/willow-trail-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Russet Point Cosmetics",
+   "legal_entity": "Russet Point Cosmetics Retail LLC",
+   "official_domain": "russet-point-cosmetics.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.russet-point-cosmetics.example/help/returns"
+   ],
+   "terms_url": "https://www.russet-point-cosmetics.example/terms",
+   "terms_snapshot": "terms/russet-point-cosmetics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Prairie Point Apothecary",
+   "legal_entity": "Prairie Point Apothecary Retail LLC",
+   "official_domain": "prairie-point-apothecary.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.prairie-point-apothecary.example/help/returns"
+   ],
+   "terms_url": "https://www.prairie-point-apothecary.example/terms",
+   "terms_snapshot": "terms/prairie-point-apothecary.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Linden Peak Beauty",
+   "legal_entity": "Linden Peak Beauty Retail LLC",
+   "official_domain": "linden-peak-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.linden-peak-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.linden-peak-beauty.example/terms",
+   "terms_snapshot": "terms/linden-peak-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Jade Stone Beauty",
+   "legal_entity": "Jade Stone Beauty Retail LLC",
+   "official_domain": "jade-stone-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.jade-stone-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.jade-stone-beauty.example/terms",
+   "terms_snapshot": "terms/jade-stone-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Indigo Hearth Apothecary",
+   "legal_entity": "Indigo Hearth Apothecary Retail LLC",
+   "official_domain": "indigo-hearth-apothecary.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.indigo-hearth-apothecary.example/help/returns"
+   ],
+   "terms_url": "https://www.indigo-hearth-apothecary.example/terms",
+   "terms_snapshot": "terms/indigo-hearth-apothecary.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Pebble Bridge Sports Online",
+   "legal_entity": "Pebble Bridge Sports Online Holdings Inc",
+   "official_domain": "PEBBLE-BRIDGE-SPORTS.EXAMPLE",
+   "category": "specialty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.pebble-bridge-sports.example/help/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Elm Field Beauty",
+   "legal_entity": "Elm Field Beauty Retail LLC",
+   "official_domain": "elm-field-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.elm-field-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.elm-field-beauty.example/terms",
+   "terms_snapshot": "terms/elm-field-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Lumen Harbor Cosmetics",
+   "legal_entity": "Lumen Harbor Cosmetics Retail LLC",
+   "official_domain": "lumen-harbor-cosmetics.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.lumen-harbor-cosmetics.example/help/returns"
+   ],
+   "terms_url": "https://www.lumen-harbor-cosmetics.example/terms",
+   "terms_snapshot": "terms/lumen-harbor-cosmetics.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Coral Stone Cosmetics Online",
+   "legal_entity": "Coral Stone Cosmetics Online Holdings Inc",
+   "official_domain": "CORAL-STONE-COSMETICS.EXAMPLE",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://coral-stone-cosmetics-returns-help.example/policy",
+    "https://www.coral-stone-cosmetics.example/help/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Nimbus Bay Apothecary",
+   "legal_entity": "Nimbus Bay Apothecary Retail LLC",
+   "official_domain": "nimbus-bay-apothecary.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.nimbus-bay-apothecary.example/help/returns"
+   ],
+   "terms_url": "https://www.nimbus-bay-apothecary.example/terms",
+   "terms_snapshot": "terms/nimbus-bay-apothecary.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Maple Grove Apothecary",
+   "legal_entity": "Maple Grove Apothecary Retail LLC",
+   "official_domain": "maple-grove-apothecary.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.maple-grove-apothecary.example/help/returns"
+   ],
+   "terms_url": "https://www.maple-grove-apothecary.example/terms",
+   "terms_snapshot": "terms/maple-grove-apothecary.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Quill Hearth Apothecary",
+   "legal_entity": "Quill Hearth Apothecary Retail LLC",
+   "official_domain": "quill-hearth-apothecary.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.quill-hearth-apothecary.example/help/returns"
+   ],
+   "terms_url": "https://www.quill-hearth-apothecary.example/terms",
+   "terms_snapshot": "terms/quill-hearth-apothecary.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Garnet Grove Electronics Outlet",
+   "legal_entity": "GARNET GROVE ELECTRONICS RETAIL, L.L.C.",
+   "official_domain": "outlet-garnet-grove-electronics.example",
+   "category": "electronics",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.outlet-garnet-grove-electronics.example/returns"
+   ],
+   "terms_url": null,
+   "terms_snapshot": null,
+   "list_source": "fictional target list v1 (second listing)"
+  },
+  {
+   "name": "Fable Gate Beauty",
+   "legal_entity": "Fable Gate Beauty Retail LLC",
+   "official_domain": "fable-gate-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.fable-gate-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.fable-gate-beauty.example/terms",
+   "terms_snapshot": "terms/fable-gate-beauty.txt",
+   "list_source": "fictional target list v1"
+  },
+  {
+   "name": "Lumen Grove Beauty",
+   "legal_entity": "Lumen Grove Beauty Retail LLC",
+   "official_domain": "lumen-grove-beauty.example",
+   "category": "beauty",
+   "region": "US",
+   "channels": [
+    "online",
+    "store"
+   ],
+   "policy_url_candidates": [
+    "https://www.lumen-grove-beauty.example/help/returns"
+   ],
+   "terms_url": "https://www.lumen-grove-beauty.example/terms",
+   "terms_snapshot": "terms/lumen-grove-beauty.txt",
+   "list_source": "fictional target list v1"
+  }
+ ]
+}

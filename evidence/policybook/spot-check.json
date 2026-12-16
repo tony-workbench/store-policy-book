@@ -1,0 +1,344 @@
+{
+ "batch": "spot-check",
+ "changes": [
+  {
+   "change_id": "chg-01",
+   "decision": "published",
+   "expected": [
+    "return_window"
+   ],
+   "flagged": [
+    "return_window"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-02",
+   "decision": "published",
+   "expected": [
+    "price_adjustment"
+   ],
+   "flagged": [
+    "price_adjustment"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-03",
+   "decision": "published",
+   "expected": [
+    "holiday_extension"
+   ],
+   "flagged": [
+    "holiday_extension"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-04",
+   "decision": "published",
+   "expected": [
+    "return_fees"
+   ],
+   "flagged": [
+    "return_fees"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-05",
+   "decision": "published",
+   "expected": [
+    "membership_extension"
+   ],
+   "flagged": [
+    "membership_extension"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-06",
+   "decision": "published",
+   "expected": [
+    "non_returnable"
+   ],
+   "flagged": [
+    "non_returnable"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-07",
+   "decision": "published",
+   "expected": [
+    "refund_method"
+   ],
+   "flagged": [
+    "refund_method"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-08",
+   "decision": "published",
+   "expected": [
+    "category_exceptions"
+   ],
+   "flagged": [
+    "category_exceptions"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-09",
+   "decision": "published",
+   "expected": [
+    "category_exceptions",
+    "return_window"
+   ],
+   "flagged": [
+    "return_window",
+    "category_exceptions"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-10",
+   "decision": "published",
+   "expected": [
+    "price_adjustment"
+   ],
+   "flagged": [
+    "price_adjustment"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-11",
+   "decision": "no_new_version",
+   "expected": [],
+   "flagged": [],
+   "kind": "wording_only"
+  },
+  {
+   "change_id": "chg-12",
+   "decision": "no_new_version",
+   "expected": [],
+   "flagged": [],
+   "kind": "wording_only"
+  }
+ ],
+ "dataset_version": "policybook-fictional-150-v1",
+ "denominator": 208,
+ "denominator_note": "field slots of the 26 sampled stores with a published record; the sample's 3 unreadable stores and 1 never-published drafts are reported separately and are not counted as agreements",
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "all_agree": 1200,
+  "all_slots": 1200,
+  "catalog_file_matches_build": true,
+  "changed_version_slots": 80,
+  "changed_version_slots_agree": 80,
+  "duplicates_in_list": 8,
+  "duplicates_merged_correctly": 8,
+  "effective_dates_checked": 127,
+  "effective_dates_correct": 127,
+  "fetch_date_used_as_effective": 0,
+  "inaccessible_reported_as_other": 0,
+  "not_stated_reported_as_not_offered": 0,
+  "page_outcome_matches_truth": 150,
+  "quotes_not_at_range": 0,
+  "source_checked": 150,
+  "spot_agree": 208,
+  "spot_draft_slots": 8,
+  "spot_draft_slots_held_pending_review": 8,
+  "spot_draft_stores": 1,
+  "spot_inaccessible_slots": 24,
+  "spot_inaccessible_slots_reported_inaccessible": 24,
+  "spot_inaccessible_stores": 3,
+  "spot_published_slots": 208,
+  "spot_published_stores": 26,
+  "spot_slots": 240,
+  "spot_stores": 30,
+  "stated_values": 717,
+  "targets_listed": 150,
+  "unknown_effective_held_pending": 12,
+  "unknown_effective_pages": 12,
+  "values_without_evidence": 0,
+  "version_changes": 10,
+  "version_changes_flagged": 10,
+  "wording_only_no_new_version": 2,
+  "wording_only_refetches": 2
+ },
+ "met": {
+  "changes_flagged": true,
+  "every_value_has_evidence": true,
+  "fetch_date_never_effective": true,
+  "missing_states_honest": true,
+  "source_check": true,
+  "spot_agreement": true
+ },
+ "model_mode": "ok",
+ "notes": "Fictional pages written by a template generator; the reader was written against the same sentence families, so this batch shows the pipeline is internally consistent and that its checks hold, not that it would read real store pages. Real-store coverage is 0 of 150 (no network). The catalog was built with the stand-in model in 'ok' mode (no injected errors) and a simulated reviewer that publishes only records whose rule checks all pass; see two-way.json for injected errors.",
+ "per_class": {
+  "apparel": {
+   "correct": 32,
+   "n": 32,
+   "rate": 1.0
+  },
+  "beauty": {
+   "correct": 24,
+   "n": 24,
+   "rate": 1.0
+  },
+  "department": {
+   "correct": 32,
+   "n": 32,
+   "rate": 1.0
+  },
+  "electronics": {
+   "correct": 24,
+   "n": 24,
+   "rate": 1.0
+  },
+  "grocery": {
+   "correct": 24,
+   "n": 24,
+   "rate": 1.0
+  },
+  "home": {
+   "correct": 24,
+   "n": 24,
+   "rate": 1.0
+  },
+  "marketplace": {
+   "correct": 16,
+   "judged": "not judged per class: only 16 slots in this stratum's sample",
+   "n": 16,
+   "rate": 1.0
+  },
+  "specialty": {
+   "correct": 32,
+   "n": 32,
+   "rate": 1.0
+  }
+ },
+ "per_truth_status": {
+  "conflicting": {
+   "correct": 6,
+   "n": 6,
+   "rate": 1.0
+  },
+  "explicitly_not_offered": {
+   "correct": 14,
+   "n": 14,
+   "rate": 1.0
+  },
+  "not_stated": {
+   "correct": 73,
+   "n": 73,
+   "rate": 1.0
+  },
+  "stated": {
+   "correct": 115,
+   "n": 115,
+   "rate": 1.0
+  }
+ },
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.1",
+ "sample": {
+  "allocation": {
+   "apparel": 5,
+   "beauty": 3,
+   "department": 4,
+   "electronics": 4,
+   "grocery": 3,
+   "home": 4,
+   "marketplace": 3,
+   "specialty": 4
+  },
+  "merchants": [
+   "elm-grove-clothing-co",
+   "ember-mill-apparel",
+   "hollow-spring-clothing-co",
+   "juniper-bay-apparel",
+   "verdant-crest-apparel",
+   "fable-gate-beauty",
+   "nimbus-bay-apothecary",
+   "willow-stone-beauty",
+   "amber-stone-department-store",
+   "umber-row-emporium",
+   "upland-mill-department-store",
+   "zephyr-grove-emporium",
+   "kestrel-trail-electronics",
+   "lumen-brook-digital",
+   "opal-gate-tech",
+   "wren-spring-digital",
+   "amber-mill-grocers",
+   "iris-spring-pantry",
+   "prairie-brook-grocers",
+   "birch-trail-living",
+   "saffron-harbor-home",
+   "tidal-harbor-home",
+   "upland-hill-furnishings",
+   "moss-mill-market",
+   "orchard-bay-bazaar",
+   "thistle-hill-market",
+   "hollow-ridge-books",
+   "pebble-bridge-sports",
+   "slate-point-books",
+   "yarrow-gate-books"
+  ],
+  "seed": 30240
+ },
+ "sample_source": "synthetic, fictional, generated by eval/policybook/gen.py seed 20261213",
+ "sample_split": {
+  "draft_never_published": [
+   "orchard-bay-bazaar"
+  ],
+  "inaccessible": [
+   "hollow-spring-clothing-co",
+   "wren-spring-digital",
+   "upland-hill-furnishings"
+  ],
+  "published": [
+   "elm-grove-clothing-co",
+   "ember-mill-apparel",
+   "juniper-bay-apparel",
+   "verdant-crest-apparel",
+   "fable-gate-beauty",
+   "nimbus-bay-apothecary",
+   "willow-stone-beauty",
+   "amber-stone-department-store",
+   "umber-row-emporium",
+   "upland-mill-department-store",
+   "zephyr-grove-emporium",
+   "kestrel-trail-electronics",
+   "lumen-brook-digital",
+   "opal-gate-tech",
+   "amber-mill-grocers",
+   "iris-spring-pantry",
+   "prairie-brook-grocers",
+   "birch-trail-living",
+   "saffron-harbor-home",
+   "tidal-harbor-home",
+   "moss-mill-market",
+   "thistle-hill-market",
+   "hollow-ridge-books",
+   "pebble-bridge-sports",
+   "slate-point-books",
+   "yarrow-gate-books"
+  ]
+ },
+ "simulated_model": true,
+ "targets": {
+  "changes_flagged": "10 made-up version changes: 10/10 flagged",
+  "every_value_has_evidence": "every value has evidence",
+  "fetch_date_never_effective": "fetch date never stands in for effective date",
+  "missing_states_honest": "missing states honest (inaccessible, not stated, not offered, conflicting each kept)",
+  "source_check": "150-store target list with every source checked",
+  "spot_agreement": "stratified spot check 30 stores x 8 fields: published slots agree at the rate of 236/240 or better; unreadable stores' slots all read inaccessible and drafts all stay pending review"
+ },
+ "undecidable": 0
+}

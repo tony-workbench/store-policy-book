@@ -1,0 +1,202 @@
+{
+ "batch": "compare-orders",
+ "dataset_version": "policybook-fictional-150-v1",
+ "denominator": 300,
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "baseline_exact": 11,
+  "developer_review_time": "not measured: no developer took part in this build",
+  "orders": 300,
+  "policybook_exact": 250,
+  "policybook_left_to_confirm": 50,
+  "policybook_wrong_date": 0,
+  "truth_has_date": 250
+ },
+ "met": {
+  "comparison_reported": true
+ },
+ "notes": "Uses the simplified last-day calculation in decisionkit/policybook/engine.py for both the truth and the Policy Book answer; Return By owns the full rules. Orders whose truth policy has no stated window are undecidable here. Real customer orders were unavailable and developer review time was not measured.",
+ "per_class": {
+  "baseline_flat_30_days": {
+   "correct": 11,
+   "n": 250,
+   "rate": 0.044
+  },
+  "truth_has_date": {
+   "correct": 250,
+   "n": 250,
+   "rate": 1.0
+  }
+ },
+ "product": "policybook",
+ "rows_sample": [
+  {
+   "baseline": "2027-01-21",
+   "merchant_id": "juniper-peak-bazaar",
+   "order_id": "ord-0001",
+   "policybook": "2027-02-08",
+   "policybook_certainty": "conservative",
+   "truth": "2027-02-08"
+  },
+  {
+   "baseline": "2026-11-02",
+   "merchant_id": "dune-peak-apparel",
+   "order_id": "ord-0002",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2027-01-25",
+   "merchant_id": "dune-peak-apparel",
+   "order_id": "ord-0003",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-12-05",
+   "merchant_id": "kelp-brook-furnishings",
+   "order_id": "ord-0004",
+   "policybook": "2026-12-07",
+   "policybook_certainty": "conservative",
+   "truth": "2026-12-07"
+  },
+  {
+   "baseline": "2027-01-04",
+   "merchant_id": "verdant-crest-apparel",
+   "order_id": "ord-0005",
+   "policybook": "2027-01-21",
+   "policybook_certainty": "conservative",
+   "truth": "2027-01-21"
+  },
+  {
+   "baseline": "2027-01-26",
+   "merchant_id": "kestrel-trail-electronics",
+   "order_id": "ord-0006",
+   "policybook": "2027-01-31",
+   "policybook_certainty": "confirmed",
+   "truth": "2027-01-31"
+  },
+  {
+   "baseline": "2026-11-21",
+   "merchant_id": "willow-stone-beauty",
+   "order_id": "ord-0007",
+   "policybook": "2026-11-06",
+   "policybook_certainty": "confirmed",
+   "truth": "2026-11-06"
+  },
+  {
+   "baseline": "2027-01-02",
+   "merchant_id": "kestrel-harbor-general-store",
+   "order_id": "ord-0008",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-11-21",
+   "merchant_id": "alder-lane-exchange",
+   "order_id": "ord-0009",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-11-27",
+   "merchant_id": "russet-hill-books",
+   "order_id": "ord-0010",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-11-23",
+   "merchant_id": "orchard-trail-exchange",
+   "order_id": "ord-0011",
+   "policybook": "2026-12-23",
+   "policybook_certainty": "conservative",
+   "truth": "2026-12-23"
+  },
+  {
+   "baseline": "2026-12-08",
+   "merchant_id": "indigo-hearth-apothecary",
+   "order_id": "ord-0012",
+   "policybook": "2026-12-08",
+   "policybook_certainty": "confirmed",
+   "truth": "2026-12-08"
+  },
+  {
+   "baseline": "2026-12-24",
+   "merchant_id": "hollow-ridge-books",
+   "order_id": "ord-0013",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-12-31",
+   "merchant_id": "thistle-brook-tech",
+   "order_id": "ord-0014",
+   "policybook": "2027-01-02",
+   "policybook_certainty": "confirmed",
+   "truth": "2027-01-02"
+  },
+  {
+   "baseline": "2026-10-09",
+   "merchant_id": "kestrel-stone-pantry",
+   "order_id": "ord-0015",
+   "policybook": "2026-09-23",
+   "policybook_certainty": "confirmed",
+   "truth": "2026-09-23"
+  },
+  {
+   "baseline": "2026-12-16",
+   "merchant_id": "linden-hill-department-store",
+   "order_id": "ord-0016",
+   "policybook": "2026-12-18",
+   "policybook_certainty": "confirmed",
+   "truth": "2026-12-18"
+  },
+  {
+   "baseline": "2026-12-18",
+   "merchant_id": "thistle-hill-market",
+   "order_id": "ord-0017",
+   "policybook": null,
+   "policybook_certainty": "to_confirm",
+   "truth": null
+  },
+  {
+   "baseline": "2026-10-24",
+   "merchant_id": "yarrow-grove-furnishings",
+   "order_id": "ord-0018",
+   "policybook": "2026-10-29",
+   "policybook_certainty": "conservative",
+   "truth": "2026-10-29"
+  },
+  {
+   "baseline": "2026-12-03",
+   "merchant_id": "verdant-crest-apparel",
+   "order_id": "ord-0019",
+   "policybook": "2026-12-21",
+   "policybook_certainty": "conservative",
+   "truth": "2026-12-21"
+  },
+  {
+   "baseline": "2026-11-08",
+   "merchant_id": "kestrel-trail-electronics",
+   "order_id": "ord-0020",
+   "policybook": "2026-11-09",
+   "policybook_certainty": "confirmed",
+   "truth": "2026-11-09"
+  }
+ ],
+ "rule_version": "policybook-rules-2026.12.1",
+ "sample_source": "synthetic fictional redacted orders, seed 1103; real customer orders unavailable",
+ "simulated_model": true,
+ "targets": {
+  "comparison_reported": "comparison script on fictional redacted orders; real customer orders and review time reported honestly"
+ },
+ "undecidable": 50
+}

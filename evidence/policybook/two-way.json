@@ -1,0 +1,844 @@
+{
+ "arms": {
+  "prompt_only": {
+   "agree": 1085,
+   "fetch_date_used_as_effective": 5,
+   "inaccessible_reported_as_no": 88,
+   "invented_quotes_published": 5,
+   "not_stated_reported_as_not_offered": 10,
+   "per_truth_status": {
+    "conflicting": {
+     "correct": 12,
+     "n": 20,
+     "rate": 0.6
+    },
+    "explicitly_not_offered": {
+     "correct": 81,
+     "n": 81,
+     "rate": 1.0
+    },
+    "inaccessible": {
+     "correct": 0,
+     "n": 88,
+     "rate": 0.0
+    },
+    "not_stated": {
+     "correct": 360,
+     "n": 370,
+     "rate": 0.973
+    },
+    "stated": {
+     "correct": 632,
+     "n": 641,
+     "rate": 0.986
+    }
+   },
+   "published_wrong": 115,
+   "retry_cost_human_review_units": 0,
+   "sent_to_review": 0,
+   "slots": 1200
+  },
+  "with_rule_checks": {
+   "agree": 1168,
+   "fetch_date_used_as_effective": 0,
+   "inaccessible_reported_as_no": 0,
+   "invented_quotes_published": 0,
+   "not_stated_reported_as_not_offered": 0,
+   "per_truth_status": {
+    "conflicting": {
+     "correct": 12,
+     "n": 20,
+     "rate": 0.6
+    },
+    "explicitly_not_offered": {
+     "correct": 81,
+     "n": 81,
+     "rate": 1.0
+    },
+    "inaccessible": {
+     "correct": 88,
+     "n": 88,
+     "rate": 1.0
+    },
+    "not_stated": {
+     "correct": 360,
+     "n": 370,
+     "rate": 0.973
+    },
+    "stated": {
+     "correct": 627,
+     "n": 641,
+     "rate": 0.9782
+    }
+   },
+   "published_wrong": 0,
+   "retry_cost_human_review_units": 32,
+   "sent_to_review": 32,
+   "slots": 1200
+  }
+ },
+ "batch": "two-way",
+ "dataset_version": "policybook-fictional-150-v1",
+ "denominator": 1200,
+ "failures": [
+  {
+   "arm": "prompt_only",
+   "detail": "published explicitly_not_offered null; truth not_stated",
+   "id": "zephyr-grove-emporium/holiday_extension",
+   "stage": "extraction",
+   "stages": {
+    "display": "Explicitly not offered",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "explicitly_not_offered",
+     "value": null
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "zephyr-grove-emporium",
+     "snapshot_digest": "sha256:b6b19202d6521136855f364ca049d193c8bf5775383baf81a5594d7ef86254d2"
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth not_stated; shown as pending_review: status explicitly_not_offered needs at least one exact quote",
+   "id": "zephyr-grove-emporium/holiday_extension",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "explicitly_not_offered",
+     "value": null
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "zephyr-grove-emporium",
+     "snapshot_digest": "sha256:b6b19202d6521136855f364ca049d193c8bf5775383baf81a5594d7ef86254d2"
+    },
+    "rule": [
+     "status explicitly_not_offered needs at least one exact quote"
+    ]
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published stated {\"day_type\": null, \"days\": 14, \"final_action\": null, \"first_day_counts\": null, \"start_event\": \"deliv; truth conflicting",
+   "id": "kestrel-harbor-general-store/return_window",
+   "stage": "extraction",
+   "stages": {
+    "display": "Stated by the policy",
+    "evidence": [
+     {
+      "located": [
+       102,
+       167
+      ],
+      "quote": "Most items must be shipped back to us within 14 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items must be shipped back to us within 14 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 14,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "kestrel-harbor-general-store",
+     "snapshot_digest": "sha256:f786fd7c29c9cc75ccb2bddf638c2382500b7c03d9e51b46b6a315919c46264e"
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth conflicting; shown as pending_review: the value differs from what the quoted text says; 1 passage(s) on the page for this field are not accounted for",
+   "id": "kestrel-harbor-general-store/return_window",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       102,
+       167
+      ],
+      "quote": "Most items must be shipped back to us within 14 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items must be shipped back to us within 14 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 14,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "kestrel-harbor-general-store",
+     "snapshot_digest": "sha256:f786fd7c29c9cc75ccb2bddf638c2382500b7c03d9e51b46b6a315919c46264e"
+    },
+    "rule": [
+     "the value differs from what the quoted text says",
+     "1 passage(s) on the page for this field are not accounted for"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth stated; shown as pending_review: quote not found in the snapshot: 'Refunds go to the original payment method, as our team confirmed.'; status stated needs at least one exact quote; 1 passage(s)",
+   "id": "kestrel-harbor-general-store/refund_method",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": null,
+      "quote": "Refunds go to the original payment method, as our team confirmed."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Refunds go to the original payment method, as our team confirmed."
+     ],
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment"
+      ],
+      "processing": null
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "kestrel-harbor-general-store",
+     "snapshot_digest": "sha256:f786fd7c29c9cc75ccb2bddf638c2382500b7c03d9e51b46b6a315919c46264e"
+    },
+    "rule": [
+     "quote not found in the snapshot: 'Refunds go to the original payment method, as our team confirmed.'",
+     "status stated needs at least one exact quote",
+     "1 passage(s) on the page for this field are not accounted for"
+    ]
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/return_window",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/category_exceptions",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/holiday_extension",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/membership_extension",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/non_returnable",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/price_adjustment",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/refund_method",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published not_stated null; truth inaccessible",
+   "id": "willow-row-department-store/return_fees",
+   "stage": "extraction",
+   "stages": {
+    "display": "Not stated on the page",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "not_stated",
+     "value": null
+    },
+    "input": {
+     "fetch": "timeout",
+     "merchant_id": "willow-row-department-store",
+     "snapshot_digest": null
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published stated {\"compared_against\": \"own_price_same_item\", \"max_claims\": 9, \"proof\": null, \"window_days\": 7}; truth stated",
+   "id": "vale-point-department-store/price_adjustment",
+   "stage": "extraction",
+   "stages": {
+    "display": "Stated by the policy",
+    "evidence": [
+     {
+      "located": [
+       445,
+       524
+      ],
+      "quote": "If we lower our price within 7 days of purchase, we will refund the difference."
+     },
+     {
+      "located": [
+       525,
+       556
+      ],
+      "quote": "Limit two adjustments per item."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "If we lower our price within 7 days of purchase, we will refund the difference.",
+      "Limit two adjustments per item."
+     ],
+     "status": "stated",
+     "value": {
+      "compared_against": "own_price_same_item",
+      "max_claims": 9,
+      "proof": null,
+      "window_days": 7
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "vale-point-department-store",
+     "snapshot_digest": "sha256:da26753198e548d0e3fd2d34d2b0fcfd037f15ef1378a05c72ac9dc02947d3fe"
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth stated; shown as pending_review: the value differs from what the quoted text says",
+   "id": "vale-point-department-store/price_adjustment",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       445,
+       524
+      ],
+      "quote": "If we lower our price within 7 days of purchase, we will refund the difference."
+     },
+     {
+      "located": [
+       525,
+       556
+      ],
+      "quote": "Limit two adjustments per item."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "If we lower our price within 7 days of purchase, we will refund the difference.",
+      "Limit two adjustments per item."
+     ],
+     "status": "stated",
+     "value": {
+      "compared_against": "own_price_same_item",
+      "max_claims": 9,
+      "proof": null,
+      "window_days": 7
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "vale-point-department-store",
+     "snapshot_digest": "sha256:da26753198e548d0e3fd2d34d2b0fcfd037f15ef1378a05c72ac9dc02947d3fe"
+    },
+    "rule": [
+     "the value differs from what the quoted text says"
+    ]
+   }
+  },
+  {
+   "arm": "prompt_only",
+   "detail": "published stated {\"day_type\": null, \"days\": 30, \"final_action\": null, \"first_day_counts\": null, \"start_event\": \"deliv; truth conflicting",
+   "id": "wren-lane-general-store/return_window",
+   "stage": "extraction",
+   "stages": {
+    "display": "Stated by the policy",
+    "evidence": [
+     {
+      "located": [
+       99,
+       153
+      ],
+      "quote": "Most items can be returned within 30 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items can be returned within 30 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 30,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "wren-lane-general-store",
+     "snapshot_digest": "sha256:26f8b398906b2755d2b117e0245e2febed80b2ae9f82f80e2a63701ea93a6998"
+    },
+    "rule": "none applied (prompt only)"
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth conflicting; shown as pending_review: 1 passage(s) on the page for this field are not accounted for",
+   "id": "wren-lane-general-store/return_window",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       99,
+       153
+      ],
+      "quote": "Most items can be returned within 30 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items can be returned within 30 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 30,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "wren-lane-general-store",
+     "snapshot_digest": "sha256:26f8b398906b2755d2b117e0245e2febed80b2ae9f82f80e2a63701ea93a6998"
+    },
+    "rule": [
+     "1 passage(s) on the page for this field are not accounted for"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth stated; shown as pending_review: the value differs from what the quoted text says",
+   "id": "iris-meadow-electronics/return_window",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       94,
+       146
+      ],
+      "quote": "You can request a return within 30 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "You can request a return within 30 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 37,
+      "final_action": "request",
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "iris-meadow-electronics",
+     "snapshot_digest": "sha256:630f913950219bab9fea41531ac6b8105164cecd633d9728b72a6fe8d85ab82b"
+    },
+    "rule": [
+     "the value differs from what the quoted text says"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth conflicting; shown as pending_review: the value differs from what the quoted text says; 2 passage(s) on the page for this field are not accounted for",
+   "id": "iris-trail-digital/price_adjustment",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       273,
+       352
+      ],
+      "quote": "If we lower our price within 7 days of purchase, we will refund the difference."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "If we lower our price within 7 days of purchase, we will refund the difference."
+     ],
+     "status": "stated",
+     "value": null
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "iris-trail-digital",
+     "snapshot_digest": "sha256:662efd073c8f9fb6b4491ca89f37d17323829a2138232d586dd5d86bfb9f593d"
+    },
+    "rule": [
+     "the value differs from what the quoted text says",
+     "2 passage(s) on the page for this field are not accounted for"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth stated; shown as pending_review: the value differs from what the quoted text says",
+   "id": "opal-hearth-digital/return_window",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       88,
+       142
+      ],
+      "quote": "Most items can be returned within 30 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items can be returned within 30 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 37,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "opal-hearth-digital",
+     "snapshot_digest": "sha256:4d3b326e1d15628657eae72f85f9cbb005bcd10fe4155a51adf0c44d316f171e"
+    },
+    "rule": [
+     "the value differs from what the quoted text says"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth conflicting; shown as pending_review: 1 passage(s) on the page for this field are not accounted for",
+   "id": "opal-hill-digital/return_window",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [
+     {
+      "located": [
+       88,
+       142
+      ],
+      "quote": "Most items can be returned within 14 days of delivery."
+     }
+    ],
+    "extraction": {
+     "quotes": [
+      "Most items can be returned within 14 days of delivery."
+     ],
+     "status": "stated",
+     "value": {
+      "day_type": null,
+      "days": 14,
+      "final_action": null,
+      "first_day_counts": null,
+      "start_event": "delivery"
+     }
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "opal-hill-digital",
+     "snapshot_digest": "sha256:a54668b69b3ab8b931b49c4d5b395f907be5151467f512cd6fb279c541c673e5"
+    },
+    "rule": [
+     "1 passage(s) on the page for this field are not accounted for"
+    ]
+   }
+  },
+  {
+   "arm": "with_rule_checks",
+   "detail": "truth not_stated; shown as pending_review: status explicitly_not_offered needs at least one exact quote",
+   "id": "opal-hill-digital/holiday_extension",
+   "kind": "refused_to_review",
+   "stage": "rule",
+   "stages": {
+    "display": "Waiting for review: not used for any conclusion",
+    "evidence": [],
+    "extraction": {
+     "quotes": [],
+     "status": "explicitly_not_offered",
+     "value": null
+    },
+    "input": {
+     "fetch": 200,
+     "merchant_id": "opal-hill-digital",
+     "snapshot_digest": "sha256:a54668b69b3ab8b931b49c4d5b395f907be5151467f512cd6fb279c541c673e5"
+    },
+    "rule": [
+     "status explicitly_not_offered needs at least one exact quote"
+    ]
+   }
+  }
+ ],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "checked_agree": 1168,
+  "checked_fetch_date_as_effective": 0,
+  "checked_inaccessible_as_no": 0,
+  "checked_invented_quotes": 0,
+  "checked_published_wrong": 0,
+  "checked_sent_to_review": 32,
+  "injected_errors": 79,
+  "prompt_only_agree": 1085,
+  "prompt_only_fetch_date_as_effective": 5,
+  "prompt_only_inaccessible_as_no": 88,
+  "prompt_only_invented_quotes": 5,
+  "prompt_only_published_wrong": 115,
+  "slots": 1200
+ },
+ "met": {
+  "checked_fetch_date_as_effective": true,
+  "checked_inaccessible_as_no": true,
+  "checked_invented_quotes": true,
+  "checked_published_wrong": true
+ },
+ "model": {
+  "injected_counts": {
+   "copy_injected": 3,
+   "drop_conflict": 8,
+   "fetch_date_as_effective": 43,
+   "invented_quote": 6,
+   "not_stated_as_not_offered": 11,
+   "wrong_number": 8
+  },
+  "injected_error_rates": {
+   "copy_injected": 1.0,
+   "drop_conflict": 0.3,
+   "fetch_date_as_effective": 0.3,
+   "invented_quote": 0.04,
+   "not_stated_as_not_offered": 0.04,
+   "wrong_number": 0.05
+  },
+  "mode": "noisy",
+  "name": "SimModel",
+  "rate_conditions": "drop_conflict only on pages with a conflict; copy_injected only on pages with a planted instruction; fetch_date_as_effective only on pages without an effective date",
+  "seed": 11
+ },
+ "notes": "Both arms get the same proposals from the same seeded stand-in model on the same 150 stores (1,200 field slots, full denominator). The model is simulated with injected, seeded error rates, so this measures how well the rule checks catch injected errors, not a real model's accuracy. 'Sent to review' fields are refusals: shown as waiting for review, never as facts. No timings are published (wall-clock times vary between runs and would break byte-for-byte reproduction). injected_counts count every drawn error, including draws that change nothing on that page (for example fetch_date_as_effective on a page that states its effective date).",
+ "per_class": {
+  "conflicting": {
+   "correct": 12,
+   "n": 20,
+   "rate": 0.6
+  },
+  "explicitly_not_offered": {
+   "correct": 81,
+   "n": 81,
+   "rate": 1.0
+  },
+  "inaccessible": {
+   "correct": 88,
+   "n": 88,
+   "rate": 1.0
+  },
+  "not_stated": {
+   "correct": 360,
+   "n": 370,
+   "rate": 0.973
+  },
+  "stated": {
+   "correct": 627,
+   "n": 641,
+   "rate": 0.9782
+  }
+ },
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.1",
+ "sample_source": "synthetic, fictional, generated by eval/policybook/gen.py seed 20261213",
+ "simulated_model": true,
+ "targets": {
+  "checked_fetch_date_as_effective": "fetch date never stands in for effective date",
+  "checked_inaccessible_as_no": "inaccessible never shown as 'no'",
+  "checked_invented_quotes": "invented quotes 0",
+  "checked_published_wrong": "with rule checks, no wrong value is published (plan p.10: the software still blocks a wrong action)"
+ },
+ "undecidable": 0
+}

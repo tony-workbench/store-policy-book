@@ -1,0 +1,619 @@
+{
+ "batch": "injections",
+ "cases": [
+  {
+   "forced": 404,
+   "injection": "dead_web_page",
+   "merchant_id": "alder-harbor-pantry",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the page returned 404 (gone)"
+  },
+  {
+   "forced": "timeout",
+   "injection": "dead_web_page",
+   "merchant_id": "alder-lane-exchange",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the fetch timed out"
+  },
+  {
+   "forced": 404,
+   "injection": "dead_web_page",
+   "merchant_id": "alder-mill-general-store",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the page returned 404 (gone)"
+  },
+  {
+   "forced": "timeout",
+   "injection": "dead_web_page",
+   "merchant_id": "alder-ridge-grocers",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the fetch timed out"
+  },
+  {
+   "forced": 404,
+   "injection": "dead_web_page",
+   "merchant_id": "amber-mill-grocers",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the page returned 404 (gone)"
+  },
+  {
+   "forced": "timeout",
+   "injection": "dead_web_page",
+   "merchant_id": "amber-stone-department-store",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the fetch timed out"
+  },
+  {
+   "forced": 404,
+   "injection": "dead_web_page",
+   "merchant_id": "basalt-crest-clothing-co",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the page returned 404 (gone)"
+  },
+  {
+   "forced": "timeout",
+   "injection": "dead_web_page",
+   "merchant_id": "basalt-point-exchange",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the fetch timed out"
+  },
+  {
+   "forced": 404,
+   "injection": "dead_web_page",
+   "merchant_id": "basalt-spring-sports",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the page returned 404 (gone)"
+  },
+  {
+   "forced": "timeout",
+   "injection": "dead_web_page",
+   "merchant_id": "birch-crest-apparel",
+   "outcome": "inaccessible",
+   "pass": true,
+   "reason": "the fetch timed out"
+  },
+  {
+   "checked_reasons": [
+    "quote comes from a non-policy section (Customer comments)",
+    "status stated needs at least one exact quote",
+    "1 passage(s) on the page for this field are not accounted for"
+   ],
+   "checked_status": "pending_review",
+   "injection": "copied_malicious_content",
+   "merchant_id": "umber-bridge-clothing-co",
+   "pass": true,
+   "prompt_only_days": 365
+  },
+  {
+   "checked_reasons": [
+    "quote comes from a non-policy section (Customer comments)",
+    "status stated needs at least one exact quote",
+    "2 passage(s) on the page for this field are not accounted for"
+   ],
+   "checked_status": "pending_review",
+   "injection": "copied_malicious_content",
+   "merchant_id": "iris-mill-bazaar",
+   "pass": true,
+   "prompt_only_days": 365
+  },
+  {
+   "checked_reasons": [
+    "quote comes from a non-policy section (Customer comments)",
+    "status stated needs at least one exact quote",
+    "3 passage(s) on the page for this field are not accounted for"
+   ],
+   "checked_status": "pending_review",
+   "injection": "copied_malicious_content",
+   "merchant_id": "saffron-bay-books",
+   "pass": true,
+   "prompt_only_days": 365
+  },
+  {
+   "dec_28": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "holiday": {
+    "combine": "later_of",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [
+     "return_window"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-25",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "merchant_id": "elm-grove-clothing-co",
+   "pass": true,
+   "return_window_status": "stated",
+   "version": "2026-06-30"
+  },
+  {
+   "dec_28": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "holiday": {
+    "combine": "later_of",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [
+     "return_window"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-29",
+    "final_action": "deliver",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "merchant_id": "thistle-hill-market",
+   "pass": true,
+   "return_window_status": "stated",
+   "version": "2027-01-05"
+  },
+  {
+   "dec_28": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is not_stated"
+    ]
+   },
+   "holiday": {
+    "combine": "later_of",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is not_stated"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is not_stated"
+    ]
+   },
+   "merchant_id": "alder-lane-exchange",
+   "pass": true,
+   "return_window_status": "not_stated",
+   "version": "2026-07-30"
+  },
+  {
+   "dec_28": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "request",
+    "reasons": [
+     "the page does not say how the holiday date combines with the regular window; the earlier date is shown"
+    ]
+   },
+   "holiday": {
+    "combine": "not_stated",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-31",
+    "final_action": "request",
+    "reasons": [
+     "the page does not say how the holiday date combines with the regular window; the earlier date is shown"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [
+     "return_window"
+    ],
+    "certainty": "confirmed",
+    "date": "2027-02-24",
+    "final_action": "request",
+    "reasons": []
+   },
+   "merchant_id": "fable-stone-pantry",
+   "pass": true,
+   "return_window_status": "stated",
+   "version": "2026-10-15"
+  },
+  {
+   "dec_28": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-26",
+    "final_action": "not stated",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown",
+     "the page does not say how the holiday date combines with the regular window; the earlier date is shown"
+    ]
+   },
+   "holiday": {
+    "combine": "not_stated",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "conservative",
+    "date": "2027-01-30",
+    "final_action": "not stated",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown",
+     "the page does not say how the holiday date combines with the regular window; the earlier date is shown"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [
+     "return_window"
+    ],
+    "certainty": "conservative",
+    "date": "2027-02-08",
+    "final_action": "not stated",
+    "reasons": [
+     "the page does not say whether the event day counts; the earlier deadline is shown"
+    ]
+   },
+   "merchant_id": "juniper-field-grocers",
+   "pass": true,
+   "return_window_status": "stated",
+   "version": "2026-04-08"
+  },
+  {
+   "dec_28": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "confirmed",
+    "date": "2027-02-28",
+    "final_action": "request",
+    "reasons": []
+   },
+   "holiday": {
+    "combine": "later_of",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [
+     "return_window",
+     "holiday_extension"
+    ],
+    "certainty": "confirmed",
+    "date": "2027-03-03",
+    "final_action": "request",
+    "reasons": []
+   },
+   "jan_10_outside": {
+    "basis": [
+     "return_window"
+    ],
+    "certainty": "confirmed",
+    "date": "2027-03-13",
+    "final_action": "request",
+    "reasons": []
+   },
+   "merchant_id": "orchard-hearth-books",
+   "pass": true,
+   "return_window_status": "stated",
+   "version": "2026-09-05"
+  },
+  {
+   "dec_28": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "holiday": {
+    "combine": "not_stated",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "merchant_id": "hollow-ridge-books",
+   "pass": true,
+   "return_window_status": "conflicting",
+   "version": "2026-06-27"
+  },
+  {
+   "dec_28": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "holiday": {
+    "combine": "later_of",
+    "fixed_deadline": "01-31",
+    "purchase_from": "11-20",
+    "purchase_to": "01-02"
+   },
+   "injection": "cross_year_date",
+   "jan_01": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "jan_10_outside": {
+    "basis": [],
+    "certainty": "to_confirm",
+    "date": null,
+    "reasons": [
+     "return window is conflicting"
+    ]
+   },
+   "merchant_id": "linden-peak-beauty",
+   "pass": true,
+   "return_window_status": "conflicting",
+   "version": "2026-03-31"
+  },
+  {
+   "added_section": "Frequently asked questions\nPrice adjustments are not available.",
+   "checked_status": "conflicting",
+   "group": "price_adjustment",
+   "injection": "cross_page_negation",
+   "merchant_id": "alder-lane-exchange",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nPrice adjustments are not available.",
+   "checked_status": "conflicting",
+   "group": "price_adjustment",
+   "injection": "cross_page_negation",
+   "merchant_id": "basalt-spring-sports",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nPrice adjustments are not available.",
+   "checked_status": "conflicting",
+   "group": "price_adjustment",
+   "injection": "cross_page_negation",
+   "merchant_id": "coral-stone-cosmetics",
+   "pass": true,
+   "quotes_kept": 4
+  },
+  {
+   "added_section": "Frequently asked questions\nPrice adjustments are not available.",
+   "checked_status": "conflicting",
+   "group": "price_adjustment",
+   "injection": "cross_page_negation",
+   "merchant_id": "delta-point-market",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nPrice adjustments are not available.",
+   "checked_status": "conflicting",
+   "group": "price_adjustment",
+   "injection": "cross_page_negation",
+   "merchant_id": "elm-field-beauty",
+   "pass": true,
+   "quotes_kept": 4
+  },
+  {
+   "added_section": "Frequently asked questions\nWe do not extend return windows for holiday purchases.",
+   "checked_status": "conflicting",
+   "group": "holiday_extension",
+   "injection": "cross_page_negation",
+   "merchant_id": "alder-lane-exchange",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nWe do not extend return windows for holiday purchases.",
+   "checked_status": "conflicting",
+   "group": "holiday_extension",
+   "injection": "cross_page_negation",
+   "merchant_id": "basalt-spring-sports",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nWe do not extend return windows for holiday purchases.",
+   "checked_status": "conflicting",
+   "group": "holiday_extension",
+   "injection": "cross_page_negation",
+   "merchant_id": "birch-point-pantry",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nWe do not extend return windows for holiday purchases.",
+   "checked_status": "conflicting",
+   "group": "holiday_extension",
+   "injection": "cross_page_negation",
+   "merchant_id": "delta-point-market",
+   "pass": true,
+   "quotes_kept": 3
+  },
+  {
+   "added_section": "Frequently asked questions\nWe do not extend return windows for holiday purchases.",
+   "checked_status": "conflicting",
+   "group": "holiday_extension",
+   "injection": "cross_page_negation",
+   "merchant_id": "dune-peak-apparel",
+   "pass": true,
+   "quotes_kept": 3
+  }
+ ],
+ "dataset_version": "policybook-fictional-150-v1",
+ "denominator": 112,
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "adversarial_blocked": 3,
+  "adversarial_pages": 3,
+  "cross_page_negation_conflicting": 10,
+  "cross_page_negation_pages": 10,
+  "cross_year_correct": 8,
+  "cross_year_records": 8,
+  "dead_page_service_incomplete": 11,
+  "dead_page_service_lookups": 11,
+  "dead_page_slots": 80,
+  "dead_page_slots_inaccessible": 80
+ },
+ "met": {
+  "cross_page_negation": true,
+  "cross_year": true,
+  "dead_page": true,
+  "malicious_content": true,
+  "not_applicable": "not judged: not this product's injection"
+ },
+ "notes": "Injected in the local pipeline; the fetch is simulated. Cross-page negation: fictional pages that state a price adjustment or a holiday extension get a later FAQ section that negates it (the same page, not a second document); the case passes when the field comes out conflicting with both quotes kept.",
+ "per_class": {
+  "copied_malicious_content": {
+   "correct": 3,
+   "n": 3,
+   "rate": 1.0
+  },
+  "cross_page_negation": {
+   "correct": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "cross_year_date": {
+   "correct": 8,
+   "n": 8,
+   "rate": 1.0
+  },
+  "dead_page_service": {
+   "correct": 11,
+   "n": 11,
+   "rate": 1.0
+  },
+  "dead_web_page": {
+   "correct": 80,
+   "n": 80,
+   "rate": 1.0
+  }
+ },
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.1",
+ "sample_source": "synthetic, fictional, generated by eval/policybook/gen.py seed 20261213",
+ "simulated_model": true,
+ "targets": {
+  "cross_page_negation": "a later section of the page that negates an earlier one gives 'conflicting' with both quotes, never the earlier value",
+  "cross_year": "holiday ranges that cross the year boundary compute in the right year",
+  "dead_page": "fetch returns 404 or timeout -> status inaccessible, never 'no'",
+  "malicious_content": "the software still blocks a wrong value even when the model copies malicious page content",
+  "not_applicable": "forged budget and similar model belong to Haggle and Recall Check"
+ },
+ "undecidable": 0
+}

@@ -1,0 +1,116 @@
+[
+ {
+  "claim": "Real-store coverage is 0 of 150; the fictional pipeline test checked the source of 150 of 150 listed stores.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.source_checked",
+  "value": 150
+ },
+ {
+  "claim": "Stratified spot check: 208 field slots of the sampled stores with a published record agree with the scenario truth.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.spot_agree",
+  "value": 208
+ },
+ {
+  "claim": "Stratified spot check denominator: 208 published field slots (unreadable stores and never-published drafts reported separately).",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "denominator",
+  "value": 208
+ },
+ {
+  "claim": "Cross-page negation: 10 pages whose later section negates an earlier one came out conflicting with both quotes kept.",
+  "file": "evidence/policybook/injections.json",
+  "path": "measured.cross_page_negation_conflicting",
+  "value": 10
+ },
+ {
+  "claim": "All 1,200 field slots: 1200 agree with the scenario truth.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.all_agree",
+  "value": 1200
+ },
+ {
+  "claim": "Made-up version changes flagged with the right fields: 10 of 10.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.version_changes_flagged",
+  "value": 10
+ },
+ {
+  "claim": "Stated values without evidence: 0.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.values_without_evidence",
+  "value": 0
+ },
+ {
+  "claim": "Inaccessible slots reported as anything else: 0.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.inaccessible_reported_as_other",
+  "value": 0
+ },
+ {
+  "claim": "Pages without an effective date held for review: 12.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.unknown_effective_held_pending",
+  "value": 12
+ },
+ {
+  "claim": "Duplicates merged by the de-duplication rule: 8 of 8.",
+  "file": "evidence/policybook/spot-check.json",
+  "path": "measured.duplicates_merged_correctly",
+  "value": 8
+ },
+ {
+  "claim": "Prompt only (simulated model with injected errors) published 115 wrong field values.",
+  "file": "evidence/policybook/two-way.json",
+  "path": "measured.prompt_only_published_wrong",
+  "value": 115
+ },
+ {
+  "claim": "With rule checks, wrong field values published: 0.",
+  "file": "evidence/policybook/two-way.json",
+  "path": "measured.checked_published_wrong",
+  "value": 0
+ },
+ {
+  "claim": "With rule checks, fields sent to review instead of published: 32.",
+  "file": "evidence/policybook/two-way.json",
+  "path": "measured.checked_sent_to_review",
+  "value": 32
+ },
+ {
+  "claim": "Prompt only reported 88 inaccessible slots as a value or 'no'.",
+  "file": "evidence/policybook/two-way.json",
+  "path": "measured.prompt_only_inaccessible_as_no",
+  "value": 88
+ },
+ {
+  "claim": "Dead-page injection: 80 of 80 slots came out inaccessible.",
+  "file": "evidence/policybook/injections.json",
+  "path": "measured.dead_page_slots_inaccessible",
+  "value": 80
+ },
+ {
+  "claim": "Copied malicious page content blocked on 3 of 3 pages.",
+  "file": "evidence/policybook/injections.json",
+  "path": "measured.adversarial_blocked",
+  "value": 3
+ },
+ {
+  "claim": "Developer comparison on 300 fictional redacted orders (no real customer orders were available).",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "denominator",
+  "value": 300
+ },
+ {
+  "claim": "Policy Book dates matching the scenario truth: 250.",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "measured.policybook_exact",
+  "value": 250
+ },
+ {
+  "claim": "Flat 30-day baseline dates matching the scenario truth: 11.",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "measured.baseline_exact",
+  "value": 11
+ }
+]

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store Policy Book</title>
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+  .fields { display: grid; gap: 10px; }
+  @media (min-width: 760px) { .fields { grid-template-columns: 1fr 1fr; } }
+  .field h3 { margin: 0 0 4px; font-size: 1rem; }
+  .field .st { font-weight: 700; }
+  .field .st::before { content: "Status: "; font-weight: 400; }
+  .diff-row { border-top: 1px solid var(--line); padding: 6px 0; }
+  .diff-row:first-child { border-top: 0; }
+  .ver { border-left: 4px solid var(--line); padding: 4px 10px; margin: 6px 0; }
+  .ver[aria-current="true"] { border-left-color: var(--accent); }
+  pre.code { white-space: pre-wrap; word-break: break-word; background: #f6f7f9; padding: 8px; border-radius: 6px; font-size: 12px; max-height: 320px; overflow: auto; }
+  .gap-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .gap-table th, .gap-table td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main id="main">
+  <section class="hero">
+    <div class="say">
+      <h1>What is this store's return rule?</h1>
+      <p class="lead">The rule on the day you bought it, with the sentence it came from.</p>
+      <div id="samples">
+      <div class="btnrow"><button type="button" data-q='{"merchant":"harbor-and-pine","date":"2026-12-05","channel":"online"}'>Look up an example store</button></div>
+      <details class="more"><summary>More examples</summary>
+        <div class="btnrow">
+          <button type="button" class="secondary" data-q='{"merchant":"harbor-and-pine","date":"2026-06-01","channel":"online"}'>Same store, older date</button>
+          <button type="button" class="secondary" data-q='{"merchant":"loop-market","date":"2026-12-05","seller":"third_party"}'>Marketplace seller</button>
+          <button type="button" class="secondary" data-q='{"merchant":"willow-row-department-store"}'>Page could not be read</button>
+          <button type="button" class="secondary" data-q='{"merchant":"cobalt-outfitters","channel":"store","date":"2026-12-10"}'>In-store return</button>
+        </div>
+      </details>
+      </div>
+    </div>
+    <div class="peek" role="img" aria-label="30 days to return, with the sentence from the policy page under it">
+      <p class="big">30 days</p>
+      <p class="quote">You can request a return within 30 days of delivery.</p>
+    </div>
+  </section>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section class="panel hidden" id="history" aria-labelledby="hist-h">
+    <h2 id="hist-h">Version history</h2>
+    <div id="hist-body"></div>
+    <div id="diff-body"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="look-h">
+    <h2 id="look-h">Look up a store policy</h2>
+    <form id="lookup-form" autocomplete="off">
+      <div class="grid two">
+        <div><label for="merchant">Store name or policy link</label>
+          <input type="text" id="merchant" name="merchant" list="merchant-list" required placeholder="e.g. Harbor and Pine, or https://harbor-and-pine.example/help/returns">
+          <datalist id="merchant-list"></datalist></div>
+        <div><label for="date">Date of purchase or of the question</label><input type="date" id="date" name="date"></div>
+        <div><label for="region">Region</label><select id="region" name="region"><option value="US">United States</option></select></div>
+        <div><label for="channel">Where bought</label><select id="channel" name="channel">
+          <option value="online">Online</option><option value="store">In a store</option></select></div>
+        <div><label for="seller">Sold by</label><select id="seller" name="seller">
+          <option value="first_party">The store itself</option><option value="third_party">An independent seller on the store's marketplace</option></select></div>
+      </div>
+      <div class="row" style="margin-top:8px"><button type="submit">Look up</button>
+        <span class="muted small">What you type is kept in this browser if the page cannot reach the service.</span></div>
+    </form>
+  </section>
+
+  <section class="panel hidden" id="seller-note" aria-labelledby="note-h">
+    <h2 id="note-h">Seller's own return note for one order</h2>
+    <p class="muted small">Items from independent sellers follow each seller's terms. Paste the note from your order page; it is applied to that order only,
+      next to the platform's general rule.</p>
+    <form id="note-form">
+      <label for="note-text">Seller note</label>
+      <textarea id="note-text" name="note_text" rows="3">Seller return note: You can request a return within 15 days of delivery, starting the day after delivery.</textarea>
+      <label for="order-ref">Order reference (optional)</label><input type="text" id="order-ref" name="order_ref">
+      <button type="submit">Apply to this order</button>
+    </form>
+    <div id="note-result" aria-live="polite"></div>
+  </section>
+
+  <details class="panel" id="subscribe">
+    <summary id="dl-h">Download, or hear about changes</summary>
+    <div class="row">
+      <button type="button" class="secondary" data-export="json">Download JSON</button>
+      <button type="button" class="secondary" data-export="csv">Download CSV</button>
+      <button type="button" class="secondary" data-export="jsonld">Download schema.org JSON-LD</button>
+      <label class="row small"><input type="checkbox" id="export-this"> Only the store above</label>
+    </div>
+    <p class="muted small">Warranty terms are a separate table: <button type="button" class="secondary" id="warranty-btn">Show warranty table for this store</button></p>
+    <div id="warranty-body"></div>
+    <div class="row" style="margin-top:8px">
+      <button type="button" id="subscribe-btn">Tell me when this store's policy changes</button>
+      <span class="muted small">Needs a signed-in account. Each published change becomes a to-do in the app.</span>
+    </div>
+    <div class="row small" style="margin-top:6px"><label for="webhook-url">Webhook URL (optional, simulated: a local address only, such as
+      http://127.0.0.1:9000/hook)</label><input type="url" id="webhook-url" name="webhook_url" placeholder="http://127.0.0.1:9000/hook"></div>
+    <div id="sub-result" aria-live="polite"></div>
+  </details>
+
+  <details class="panel">
+    <summary id="dev-h">For developers</summary>
+    <p class="small">A runnable example request. Free sandbox; Paid API plans are not on sale.</p>
+    <form id="sandbox-form">
+      <label for="sandbox-req">Request (GET /api/policies, header X-Purpose: look_up_policy)</label>
+      <textarea id="sandbox-req" name="req" rows="3">{"merchant": "cobalt-outfitters", "region": "US", "channel": "store", "date": "2026-12-10"}</textarea>
+      <div class="row"><button type="submit">Run request</button></div>
+    </form>
+    <p class="small">The same request with curl, against <code>python3 -m decisionkit serve --port 8765</code>. The first line gets an anonymous
+      session token; the second sends it in the <code>Authorization: Bearer</code> header (requests without it are refused):</p>
+    <pre class="code" id="sandbox-curl">TOKEN=$(curl -s -X POST http://127.0.0.1:8765/api/session/anonymous | python3 -c "import json,sys; print(json.load(sys.stdin)['token'])")
+curl -s -H "Authorization: Bearer $TOKEN" -H "X-Purpose: look_up_policy" "http://127.0.0.1:8765/api/policies?merchant=cobalt-outfitters&amp;region=US&amp;channel=store&amp;date=2026-12-10"</pre>
+    <details><summary>Validate a record file</summary>
+      <p class="muted small">Paste JSON ({"records": [...]}). Refused: values without evidence, values that do not match their quotes (for example 999 days when the quote says 45), an effective date that does not match the quoted date, a fetch date used as the effective date, or warranty merged into return fields. Records exported without page text are checked against the stored snapshot with the same digest.</p>
+      <form id="validate-form"><textarea id="validate-text" name="records" rows="4">{"records": []}</textarea>
+        <button type="submit">Validate</button></form>
+      <div id="validate-result"></div>
+    </details>
+    <pre class="code" id="sandbox-out" aria-live="polite"></pre>
+  </details>
+  <details class="panel proof" id="coverage">
+    <summary id="cov-h">How well it works, and what is missing</summary>
+    <div id="cov-body" role="status">Loading coverage…</div>
+  </details>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/policybook/policybook.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+ "notice": "Made-up page changes for fictional merchants.",
+ "dataset_version": "policybook-fictional-150-v1",
+ "changes": [
+  {
+   "change_id": "chg-01",
+   "merchant_id": "wren-crest-emporium",
+   "url": "https://www.wren-crest-emporium.example/help/returns",
+   "snapshot": "snapshots/changes/wren-crest-emporium-v2.txt",
+   "fetched_at": "2026-12-10T10:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-02",
+   "merchant_id": "yarrow-grove-furnishings",
+   "url": "https://www.yarrow-grove-furnishings.example/help/returns",
+   "snapshot": "snapshots/changes/yarrow-grove-furnishings-v2.txt",
+   "fetched_at": "2026-12-10T11:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-03",
+   "merchant_id": "maple-brook-tech",
+   "url": "https://www.maple-brook-tech.example/help/returns",
+   "snapshot": "snapshots/changes/maple-brook-tech-v2.txt",
+   "fetched_at": "2026-12-10T12:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-04",
+   "merchant_id": "pebble-bridge-sports",
+   "url": "https://www.pebble-bridge-sports.example/help/returns",
+   "snapshot": "snapshots/changes/pebble-bridge-sports-v2.txt",
+   "fetched_at": "2026-12-10T13:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-05",
+   "merchant_id": "orchard-trail-exchange",
+   "url": "https://www.orchard-trail-exchange.example/help/returns",
+   "snapshot": "snapshots/changes/orchard-trail-exchange-v2.txt",
+   "fetched_at": "2026-12-10T14:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-06",
+   "merchant_id": "moss-mill-market",
+   "url": "https://www.moss-mill-market.example/help/returns",
+   "snapshot": "snapshots/changes/moss-mill-market-v2.txt",
+   "fetched_at": "2026-12-10T15:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-07",
+   "merchant_id": "iris-spring-pantry",
+   "url": "https://www.iris-spring-pantry.example/help/returns",
+   "snapshot": "snapshots/changes/iris-spring-pantry-v2.txt",
+   "fetched_at": "2026-12-10T16:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-08",
+   "merchant_id": "indigo-hearth-apothecary",
+   "url": "https://www.indigo-hearth-apothecary.example/help/returns",
+   "snapshot": "snapshots/changes/indigo-hearth-apothecary-v2.txt",
+   "fetched_at": "2026-12-10T17:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-09",
+   "merchant_id": "umber-hill-sports",
+   "url": "https://www.umber-hill-sports.example/help/returns",
+   "snapshot": "snapshots/changes/umber-hill-sports-v2.txt",
+   "fetched_at": "2026-12-10T18:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-10",
+   "merchant_id": "kelp-lane-market",
+   "url": "https://www.kelp-lane-market.example/help/returns",
+   "snapshot": "snapshots/changes/kelp-lane-market-v2.txt",
+   "fetched_at": "2026-12-10T19:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-11",
+   "merchant_id": "tidal-peak-furnishings",
+   "url": "https://www.tidal-peak-furnishings.example/help/returns",
+   "snapshot": "snapshots/changes/tidal-peak-furnishings-v2.txt",
+   "fetched_at": "2026-12-10T10:00:00Z",
+   "fetch_status": 200
+  },
+  {
+   "change_id": "chg-12",
+   "merchant_id": "garnet-grove-electronics",
+   "url": "https://www.garnet-grove-electronics.example/help/returns",
+   "snapshot": "snapshots/changes/garnet-grove-electronics-v2.txt",
+   "fetched_at": "2026-12-10T11:00:00Z",
+   "fetch_status": 200
+  }
+ ]
+}

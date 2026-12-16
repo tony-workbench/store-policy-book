@@ -1,0 +1,746 @@
+{
+ "dataset_version": "policybook-fictional-150-v1",
+ "fetches": {
+  "https://www.alder-harbor-pantry.example/help/returns": {
+   "fetched_at": "2026-11-29T15:25:00Z",
+   "snapshot": "snapshots/alder-harbor-pantry.txt",
+   "status": 200
+  },
+  "https://www.alder-lane-exchange.example/help/returns": {
+   "fetched_at": "2026-11-30T19:05:00Z",
+   "snapshot": "snapshots/alder-lane-exchange.txt",
+   "status": 200
+  },
+  "https://www.alder-mill-general-store.example/help/returns": {
+   "fetched_at": "2026-11-28T14:00:00Z",
+   "snapshot": "snapshots/alder-mill-general-store.txt",
+   "status": 200
+  },
+  "https://www.alder-ridge-grocers.example/help/returns": {
+   "fetched_at": "2026-11-30T19:29:00Z",
+   "snapshot": "snapshots/alder-ridge-grocers.txt",
+   "status": 200
+  },
+  "https://www.amber-lane-exchange.example/help/returns": {
+   "fetched_at": "2026-11-29T15:19:00Z",
+   "snapshot": null,
+   "status": "not_attempted"
+  },
+  "https://www.amber-mill-grocers.example/help/returns": {
+   "fetched_at": "2026-11-28T17:15:00Z",
+   "snapshot": "snapshots/amber-mill-grocers.txt",
+   "status": 200
+  },
+  "https://www.amber-stone-department-store.example/help/returns": {
+   "fetched_at": "2026-11-30T19:17:00Z",
+   "snapshot": "snapshots/amber-stone-department-store.txt",
+   "status": 200
+  },
+  "https://www.basalt-crest-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-28T17:57:00Z",
+   "snapshot": "snapshots/basalt-crest-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.basalt-hearth-living.example/help/returns": {
+   "fetched_at": "2026-11-30T16:38:00Z",
+   "snapshot": null,
+   "status": "timeout"
+  },
+  "https://www.basalt-point-exchange.example/help/returns": {
+   "fetched_at": "2026-11-28T17:51:00Z",
+   "snapshot": "snapshots/basalt-point-exchange.txt",
+   "status": 200
+  },
+  "https://www.basalt-spring-sports.example/help/returns": {
+   "fetched_at": "2026-11-29T18:46:00Z",
+   "snapshot": "snapshots/basalt-spring-sports.txt",
+   "status": 200
+  },
+  "https://www.birch-crest-apparel.example/help/returns": {
+   "fetched_at": "2026-11-28T14:36:00Z",
+   "snapshot": "snapshots/birch-crest-apparel.txt",
+   "status": 200
+  },
+  "https://www.birch-point-pantry.example/help/returns": {
+   "fetched_at": "2026-11-30T16:32:00Z",
+   "snapshot": "snapshots/birch-point-pantry.txt",
+   "status": 200
+  },
+  "https://www.birch-trail-living.example/help/returns": {
+   "fetched_at": "2026-11-29T18:10:00Z",
+   "snapshot": "snapshots/birch-trail-living.txt",
+   "status": 200
+  },
+  "https://www.coral-ridge-living.example/help/returns": {
+   "fetched_at": "2026-11-29T18:52:00Z",
+   "snapshot": "snapshots/coral-ridge-living.txt",
+   "status": 200
+  },
+  "https://www.coral-stone-cosmetics.example/help/returns": {
+   "fetched_at": "2026-11-29T18:52:00Z",
+   "snapshot": "snapshots/coral-stone-cosmetics.txt",
+   "status": 200
+  },
+  "https://www.delta-bridge-tech.example/help/returns": {
+   "fetched_at": "2026-11-28T14:12:00Z",
+   "snapshot": "snapshots/delta-bridge-tech.txt",
+   "status": 200
+  },
+  "https://www.delta-crest-grocers.example/help/returns": {
+   "fetched_at": "2026-11-28T14:18:00Z",
+   "snapshot": "snapshots/delta-crest-grocers.txt",
+   "status": 200
+  },
+  "https://www.delta-meadow-department-store.example/help/returns": {
+   "fetched_at": "2026-11-29T15:49:00Z",
+   "snapshot": "snapshots/delta-meadow-department-store.txt",
+   "status": 200
+  },
+  "https://www.delta-point-market.example/help/returns": {
+   "fetched_at": "2026-11-28T17:09:00Z",
+   "snapshot": "snapshots/delta-point-market.txt",
+   "status": 200
+  },
+  "https://www.delta-ridge-home.example/help/returns": {
+   "fetched_at": "2026-11-29T18:34:00Z",
+   "snapshot": "snapshots/delta-ridge-home.txt",
+   "status": 200
+  },
+  "https://www.dune-peak-apparel.example/help/returns": {
+   "fetched_at": "2026-11-28T14:54:00Z",
+   "snapshot": "snapshots/dune-peak-apparel.txt",
+   "status": 200
+  },
+  "https://www.elm-field-beauty.example/help/returns": {
+   "fetched_at": "2026-11-30T19:41:00Z",
+   "snapshot": "snapshots/elm-field-beauty.txt",
+   "status": 200
+  },
+  "https://www.elm-grove-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-29T15:43:00Z",
+   "snapshot": "snapshots/elm-grove-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.ember-bay-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-28T17:15:00Z",
+   "snapshot": "snapshots/ember-bay-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.ember-field-general-store.example/help/returns": {
+   "fetched_at": "2026-11-29T15:31:00Z",
+   "snapshot": "snapshots/ember-field-general-store.txt",
+   "status": 200
+  },
+  "https://www.ember-mill-apparel.example/help/returns": {
+   "fetched_at": "2026-11-29T15:07:00Z",
+   "snapshot": "snapshots/ember-mill-apparel.txt",
+   "status": 200
+  },
+  "https://www.fable-bridge-tech.example/help/returns": {
+   "fetched_at": "2026-11-29T15:37:00Z",
+   "snapshot": "snapshots/fable-bridge-tech.txt",
+   "status": 200
+  },
+  "https://www.fable-gate-beauty.example/help/returns": {
+   "fetched_at": "2026-11-29T18:16:00Z",
+   "snapshot": "snapshots/fable-gate-beauty.txt",
+   "status": 200
+  },
+  "https://www.fable-stone-pantry.example/help/returns": {
+   "fetched_at": "2026-11-29T15:43:00Z",
+   "snapshot": "snapshots/fable-stone-pantry.txt",
+   "status": 200
+  },
+  "https://www.fern-gate-apparel.example/help/returns": {
+   "fetched_at": "2026-11-30T16:32:00Z",
+   "snapshot": "snapshots/fern-gate-apparel.txt",
+   "status": 200
+  },
+  "https://www.fern-row-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-29T18:28:00Z",
+   "snapshot": "snapshots/fern-row-outfitters.txt",
+   "status": 200
+  },
+  "https://www.garnet-grove-electronics.example/help/returns": {
+   "fetched_at": "2026-11-28T14:30:00Z",
+   "snapshot": "snapshots/garnet-grove-electronics.txt",
+   "status": 200
+  },
+  "https://www.garnet-spring-tech.example/help/returns": {
+   "fetched_at": "2026-11-29T18:58:00Z",
+   "snapshot": "snapshots/garnet-spring-tech.txt",
+   "status": 200
+  },
+  "https://www.granite-hearth-apparel.example/help/returns": {
+   "fetched_at": "2026-11-30T19:53:00Z",
+   "snapshot": "snapshots/granite-hearth-apparel.txt",
+   "status": 200
+  },
+  "https://www.granite-hill-books.example/help/returns": {
+   "fetched_at": "2026-11-28T14:00:00Z",
+   "snapshot": "snapshots/granite-hill-books.txt",
+   "status": 200
+  },
+  "https://www.heron-hill-digital.example/help/returns": {
+   "fetched_at": "2026-11-29T18:34:00Z",
+   "snapshot": "snapshots/heron-hill-digital.txt",
+   "status": 200
+  },
+  "https://www.heron-meadow-apparel.example/help/returns": {
+   "fetched_at": "2026-11-30T19:11:00Z",
+   "snapshot": "snapshots/heron-meadow-apparel.txt",
+   "status": 200
+  },
+  "https://www.heron-peak-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-30T16:44:00Z",
+   "snapshot": "snapshots/heron-peak-bazaar.txt",
+   "status": 200
+  },
+  "https://www.heron-trail-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-28T17:39:00Z",
+   "snapshot": "snapshots/heron-trail-outfitters.txt",
+   "status": 200
+  },
+  "https://www.hollow-ridge-books.example/help/returns": {
+   "fetched_at": "2026-11-28T14:42:00Z",
+   "snapshot": "snapshots/hollow-ridge-books.txt",
+   "status": 200
+  },
+  "https://www.hollow-spring-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-30T16:08:00Z",
+   "snapshot": null,
+   "status": 404
+  },
+  "https://www.indigo-gate-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-29T18:22:00Z",
+   "snapshot": "snapshots/indigo-gate-outfitters.txt",
+   "status": 200
+  },
+  "https://www.indigo-hearth-apothecary.example/help/returns": {
+   "fetched_at": "2026-11-29T18:34:00Z",
+   "snapshot": "snapshots/indigo-hearth-apothecary.txt",
+   "status": 200
+  },
+  "https://www.indigo-hill-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-29T15:55:00Z",
+   "snapshot": "snapshots/indigo-hill-furnishings.txt",
+   "status": 200
+  },
+  "https://www.indigo-row-pantry.example/help/returns": {
+   "fetched_at": "2026-11-29T18:04:00Z",
+   "snapshot": "snapshots/indigo-row-pantry.txt",
+   "status": 200
+  },
+  "https://www.iris-hearth-electronics.example/help/returns": {
+   "fetched_at": "2026-11-29T18:40:00Z",
+   "snapshot": "snapshots/iris-hearth-electronics.txt",
+   "status": 200
+  },
+  "https://www.iris-meadow-electronics.example/help/returns": {
+   "fetched_at": "2026-11-29T15:55:00Z",
+   "snapshot": "snapshots/iris-meadow-electronics.txt",
+   "status": 200
+  },
+  "https://www.iris-mill-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-30T19:47:00Z",
+   "snapshot": "snapshots/iris-mill-bazaar.txt",
+   "status": 200
+  },
+  "https://www.iris-row-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-29T15:31:00Z",
+   "snapshot": "snapshots/iris-row-furnishings.txt",
+   "status": 200
+  },
+  "https://www.iris-spring-pantry.example/help/returns": {
+   "fetched_at": "2026-11-30T19:11:00Z",
+   "snapshot": "snapshots/iris-spring-pantry.txt",
+   "status": 200
+  },
+  "https://www.iris-trail-digital.example/help/returns": {
+   "fetched_at": "2026-11-30T16:02:00Z",
+   "snapshot": "snapshots/iris-trail-digital.txt",
+   "status": 200
+  },
+  "https://www.jade-crest-department-store.example/help/returns": {
+   "fetched_at": "2026-11-28T17:21:00Z",
+   "snapshot": "snapshots/jade-crest-department-store.txt",
+   "status": 200
+  },
+  "https://www.jade-hill-home.example/help/returns": {
+   "fetched_at": "2026-11-30T19:41:00Z",
+   "snapshot": "snapshots/jade-hill-home.txt",
+   "status": 200
+  },
+  "https://www.jade-stone-beauty.example/help/returns": {
+   "fetched_at": "2026-11-28T17:27:00Z",
+   "snapshot": "snapshots/jade-stone-beauty.txt",
+   "status": 200
+  },
+  "https://www.juniper-bay-apparel.example/help/returns": {
+   "fetched_at": "2026-11-29T15:25:00Z",
+   "snapshot": "snapshots/juniper-bay-apparel.txt",
+   "status": 200
+  },
+  "https://www.juniper-field-grocers.example/help/returns": {
+   "fetched_at": "2026-11-28T17:57:00Z",
+   "snapshot": "snapshots/juniper-field-grocers.txt",
+   "status": 200
+  },
+  "https://www.juniper-mill-living.example/help/returns": {
+   "fetched_at": "2026-11-28T17:27:00Z",
+   "snapshot": null,
+   "status": "not_attempted"
+  },
+  "https://www.juniper-peak-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-29T18:16:00Z",
+   "snapshot": "snapshots/juniper-peak-bazaar.txt",
+   "status": 200
+  },
+  "https://www.kelp-brook-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-28T17:45:00Z",
+   "snapshot": "snapshots/kelp-brook-furnishings.txt",
+   "status": 200
+  },
+  "https://www.kelp-lane-market.example/help/returns": {
+   "fetched_at": "2026-11-28T14:30:00Z",
+   "snapshot": "snapshots/kelp-lane-market.txt",
+   "status": 200
+  },
+  "https://www.kelp-point-general-store.example/help/returns": {
+   "fetched_at": "2026-11-29T15:13:00Z",
+   "snapshot": "snapshots/kelp-point-general-store.txt",
+   "status": 200
+  },
+  "https://www.kestrel-harbor-general-store.example/help/returns": {
+   "fetched_at": "2026-11-29T18:10:00Z",
+   "snapshot": "snapshots/kestrel-harbor-general-store.txt",
+   "status": 200
+  },
+  "https://www.kestrel-peak-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-30T16:20:00Z",
+   "snapshot": "snapshots/kestrel-peak-furnishings.txt",
+   "status": 200
+  },
+  "https://www.kestrel-stone-pantry.example/help/returns": {
+   "fetched_at": "2026-11-28T14:36:00Z",
+   "snapshot": "snapshots/kestrel-stone-pantry.txt",
+   "status": 200
+  },
+  "https://www.kestrel-trail-electronics.example/help/returns": {
+   "fetched_at": "2026-11-30T19:05:00Z",
+   "snapshot": "snapshots/kestrel-trail-electronics.txt",
+   "status": 200
+  },
+  "https://www.linden-brook-hobby-shop.example/help/returns": {
+   "fetched_at": "2026-11-28T14:24:00Z",
+   "snapshot": "snapshots/linden-brook-hobby-shop.txt",
+   "status": 200
+  },
+  "https://www.linden-field-sports.example/help/returns": {
+   "fetched_at": "2026-11-30T19:35:00Z",
+   "snapshot": "snapshots/linden-field-sports.txt",
+   "status": 200
+  },
+  "https://www.linden-hearth-general-store.example/help/returns": {
+   "fetched_at": "2026-11-29T18:28:00Z",
+   "snapshot": "snapshots/linden-hearth-general-store.txt",
+   "status": 200
+  },
+  "https://www.linden-hill-department-store.example/help/returns": {
+   "fetched_at": "2026-11-30T19:35:00Z",
+   "snapshot": "snapshots/linden-hill-department-store.txt",
+   "status": 200
+  },
+  "https://www.linden-peak-beauty.example/help/returns": {
+   "fetched_at": "2026-11-30T16:20:00Z",
+   "snapshot": "snapshots/linden-peak-beauty.txt",
+   "status": 200
+  },
+  "https://www.lumen-brook-digital.example/help/returns": {
+   "fetched_at": "2026-11-28T17:27:00Z",
+   "snapshot": "snapshots/lumen-brook-digital.txt",
+   "status": 200
+  },
+  "https://www.lumen-grove-beauty.example/help/returns": {
+   "fetched_at": "2026-11-30T19:23:00Z",
+   "snapshot": "snapshots/lumen-grove-beauty.txt",
+   "status": 200
+  },
+  "https://www.lumen-harbor-cosmetics.example/help/returns": {
+   "fetched_at": "2026-11-28T14:48:00Z",
+   "snapshot": "snapshots/lumen-harbor-cosmetics.txt",
+   "status": 200
+  },
+  "https://www.lumen-meadow-books.example/help/returns": {
+   "fetched_at": "2026-11-28T17:21:00Z",
+   "snapshot": "snapshots/lumen-meadow-books.txt",
+   "status": 200
+  },
+  "https://www.maple-bay-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-29T18:58:00Z",
+   "snapshot": "snapshots/maple-bay-bazaar.txt",
+   "status": 200
+  },
+  "https://www.maple-brook-tech.example/help/returns": {
+   "fetched_at": "2026-11-30T16:26:00Z",
+   "snapshot": "snapshots/maple-brook-tech.txt",
+   "status": 200
+  },
+  "https://www.maple-grove-apothecary.example/help/returns": {
+   "fetched_at": "2026-11-30T16:02:00Z",
+   "snapshot": "snapshots/maple-grove-apothecary.txt",
+   "status": 200
+  },
+  "https://www.maple-ridge-emporium.example/help/returns": {
+   "fetched_at": "2026-11-29T18:52:00Z",
+   "snapshot": "snapshots/maple-ridge-emporium.txt",
+   "status": 200
+  },
+  "https://www.moss-mill-market.example/help/returns": {
+   "fetched_at": "2026-11-28T14:12:00Z",
+   "snapshot": "snapshots/moss-mill-market.txt",
+   "status": 200
+  },
+  "https://www.nimbus-bay-apothecary.example/help/returns": {
+   "fetched_at": "2026-11-29T15:55:00Z",
+   "snapshot": "snapshots/nimbus-bay-apothecary.txt",
+   "status": 200
+  },
+  "https://www.nimbus-point-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-28T17:03:00Z",
+   "snapshot": "snapshots/nimbus-point-furnishings.txt",
+   "status": 200
+  },
+  "https://www.nimbus-stone-books.example/help/returns": {
+   "fetched_at": "2026-11-28T17:39:00Z",
+   "snapshot": "snapshots/nimbus-stone-books.txt",
+   "status": 200
+  },
+  "https://www.nimbus-trail-electronics.example/help/returns": {
+   "fetched_at": "2026-11-30T19:23:00Z",
+   "snapshot": "snapshots/nimbus-trail-electronics.txt",
+   "status": 200
+  },
+  "https://www.north-hill-home.example/help/returns": {
+   "fetched_at": "2026-11-29T15:13:00Z",
+   "snapshot": "snapshots/north-hill-home.txt",
+   "status": 200
+  },
+  "https://www.opal-gate-tech.example/help/returns": {
+   "fetched_at": "2026-11-28T17:33:00Z",
+   "snapshot": "snapshots/opal-gate-tech.txt",
+   "status": 200
+  },
+  "https://www.opal-grove-electronics.example/help/returns": {
+   "fetched_at": "2026-11-28T17:09:00Z",
+   "snapshot": "snapshots/opal-grove-electronics.txt",
+   "status": 200
+  },
+  "https://www.opal-hearth-digital.example/help/returns": {
+   "fetched_at": "2026-11-30T16:44:00Z",
+   "snapshot": "snapshots/opal-hearth-digital.txt",
+   "status": 200
+  },
+  "https://www.opal-hill-digital.example/help/returns": {
+   "fetched_at": "2026-11-28T17:51:00Z",
+   "snapshot": "snapshots/opal-hill-digital.txt",
+   "status": 200
+  },
+  "https://www.opal-peak-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-30T16:26:00Z",
+   "snapshot": "snapshots/opal-peak-bazaar.txt",
+   "status": 200
+  },
+  "https://www.orchard-bay-bazaar.example/help/returns": {
+   "fetched_at": "2026-11-29T15:37:00Z",
+   "snapshot": "snapshots/orchard-bay-bazaar.txt",
+   "status": 200
+  },
+  "https://www.orchard-hearth-books.example/help/returns": {
+   "fetched_at": "2026-11-30T16:14:00Z",
+   "snapshot": "snapshots/orchard-hearth-books.txt",
+   "status": 200
+  },
+  "https://www.orchard-lane-market.example/help/returns": {
+   "fetched_at": "2026-11-28T17:33:00Z",
+   "snapshot": "snapshots/orchard-lane-market.txt",
+   "status": 200
+  },
+  "https://www.orchard-trail-exchange.example/help/returns": {
+   "fetched_at": "2026-11-29T18:40:00Z",
+   "snapshot": "snapshots/orchard-trail-exchange.txt",
+   "status": 200
+  },
+  "https://www.pebble-bridge-sports.example/help/returns": {
+   "fetched_at": "2026-11-30T16:38:00Z",
+   "snapshot": "snapshots/pebble-bridge-sports.txt",
+   "status": 200
+  },
+  "https://www.pebble-harbor-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-30T19:29:00Z",
+   "snapshot": null,
+   "status": 404
+  },
+  "https://www.prairie-brook-grocers.example/help/returns": {
+   "fetched_at": "2026-11-30T16:08:00Z",
+   "snapshot": "snapshots/prairie-brook-grocers.txt",
+   "status": 200
+  },
+  "https://www.prairie-harbor-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-29T15:01:00Z",
+   "snapshot": "snapshots/prairie-harbor-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.prairie-meadow-apparel.example/help/returns": {
+   "fetched_at": "2026-11-28T14:42:00Z",
+   "snapshot": "snapshots/prairie-meadow-apparel.txt",
+   "status": 200
+  },
+  "https://www.prairie-point-apothecary.example/help/returns": {
+   "fetched_at": "2026-11-29T15:13:00Z",
+   "snapshot": null,
+   "status": "sign_in_required"
+  },
+  "https://www.quarry-ridge-sports.example/help/returns": {
+   "fetched_at": "2026-11-29T15:31:00Z",
+   "snapshot": "snapshots/quarry-ridge-sports.txt",
+   "status": 200
+  },
+  "https://www.quarry-row-digital.example/help/returns": {
+   "fetched_at": "2026-11-29T15:19:00Z",
+   "snapshot": "snapshots/quarry-row-digital.txt",
+   "status": 200
+  },
+  "https://www.quill-hearth-apothecary.example/help/returns": {
+   "fetched_at": "2026-11-28T17:09:00Z",
+   "snapshot": null,
+   "status": "not_attempted"
+  },
+  "https://www.quill-spring-living.example/help/returns": {
+   "fetched_at": "2026-11-30T19:59:00Z",
+   "snapshot": "snapshots/quill-spring-living.txt",
+   "status": 200
+  },
+  "https://www.rivet-grove-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-30T16:50:00Z",
+   "snapshot": "snapshots/rivet-grove-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.rivet-harbor-foods.example/help/returns": {
+   "fetched_at": "2026-11-29T18:22:00Z",
+   "snapshot": "snapshots/rivet-harbor-foods.txt",
+   "status": 200
+  },
+  "https://www.rivet-stone-general-store.example/help/returns": {
+   "fetched_at": "2026-11-28T17:03:00Z",
+   "snapshot": "snapshots/rivet-stone-general-store.txt",
+   "status": 200
+  },
+  "https://www.russet-hill-books.example/help/returns": {
+   "fetched_at": "2026-11-30T16:56:00Z",
+   "snapshot": "snapshots/russet-hill-books.txt",
+   "status": 200
+  },
+  "https://www.russet-meadow-sports.example/help/returns": {
+   "fetched_at": "2026-11-29T18:10:00Z",
+   "snapshot": "snapshots/russet-meadow-sports.txt",
+   "status": 200
+  },
+  "https://www.russet-point-cosmetics.example/help/returns": {
+   "fetched_at": "2026-11-28T14:06:00Z",
+   "snapshot": "snapshots/russet-point-cosmetics.txt",
+   "status": 200
+  },
+  "https://www.saffron-bay-books.example/help/returns": {
+   "fetched_at": "2026-11-29T15:49:00Z",
+   "snapshot": "snapshots/saffron-bay-books.txt",
+   "status": 200
+  },
+  "https://www.saffron-brook-books.example/help/returns": {
+   "fetched_at": "2026-11-29T15:07:00Z",
+   "snapshot": "snapshots/saffron-brook-books.txt",
+   "status": 200
+  },
+  "https://www.saffron-harbor-home.example/help/returns": {
+   "fetched_at": "2026-11-30T19:17:00Z",
+   "snapshot": "snapshots/saffron-harbor-home.txt",
+   "status": 200
+  },
+  "https://www.saffron-hearth-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-29T18:04:00Z",
+   "snapshot": "snapshots/saffron-hearth-outfitters.txt",
+   "status": 200
+  },
+  "https://www.slate-gate-grocers.example/help/returns": {
+   "fetched_at": "2026-11-29T15:01:00Z",
+   "snapshot": "snapshots/slate-gate-grocers.txt",
+   "status": 200
+  },
+  "https://www.slate-hearth-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-30T16:56:00Z",
+   "snapshot": "snapshots/slate-hearth-furnishings.txt",
+   "status": 200
+  },
+  "https://www.slate-point-books.example/help/returns": {
+   "fetched_at": "2026-11-29T18:28:00Z",
+   "snapshot": "snapshots/slate-point-books.txt",
+   "status": 200
+  },
+  "https://www.thistle-brook-tech.example/help/returns": {
+   "fetched_at": "2026-11-30T19:47:00Z",
+   "snapshot": "snapshots/thistle-brook-tech.txt",
+   "status": 200
+  },
+  "https://www.thistle-hill-market.example/help/returns": {
+   "fetched_at": "2026-11-30T19:23:00Z",
+   "snapshot": "snapshots/thistle-hill-market.txt",
+   "status": 200
+  },
+  "https://www.tidal-harbor-home.example/help/returns": {
+   "fetched_at": "2026-11-29T15:49:00Z",
+   "snapshot": "snapshots/tidal-harbor-home.txt",
+   "status": 200
+  },
+  "https://www.tidal-peak-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-30T16:02:00Z",
+   "snapshot": "snapshots/tidal-peak-furnishings.txt",
+   "status": 200
+  },
+  "https://www.tidal-ridge-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-30T19:35:00Z",
+   "snapshot": "snapshots/tidal-ridge-outfitters.txt",
+   "status": 200
+  },
+  "https://www.tidal-trail-hobby-shop.example/help/returns": {
+   "fetched_at": "2026-11-30T19:53:00Z",
+   "snapshot": "snapshots/tidal-trail-hobby-shop.txt",
+   "status": 200
+  },
+  "https://www.umber-bridge-clothing-co.example/help/returns": {
+   "fetched_at": "2026-11-29T18:46:00Z",
+   "snapshot": "snapshots/umber-bridge-clothing-co.txt",
+   "status": 200
+  },
+  "https://www.umber-harbor-emporium.example/help/returns": {
+   "fetched_at": "2026-11-28T14:06:00Z",
+   "snapshot": "snapshots/umber-harbor-emporium.txt",
+   "status": 200
+  },
+  "https://www.umber-hill-sports.example/help/returns": {
+   "fetched_at": "2026-11-28T17:03:00Z",
+   "snapshot": "snapshots/umber-hill-sports.txt",
+   "status": 200
+  },
+  "https://www.umber-point-general-store.example/help/returns": {
+   "fetched_at": "2026-11-30T16:14:00Z",
+   "snapshot": "snapshots/umber-point-general-store.txt",
+   "status": 200
+  },
+  "https://www.umber-row-emporium.example/help/returns": {
+   "fetched_at": "2026-11-28T14:42:00Z",
+   "snapshot": "snapshots/umber-row-emporium.txt",
+   "status": 200
+  },
+  "https://www.upland-crest-apparel.example/help/returns": {
+   "fetched_at": "2026-11-28T17:21:00Z",
+   "snapshot": "snapshots/upland-crest-apparel.txt",
+   "status": 200
+  },
+  "https://www.upland-hearth-electronics.example/help/returns": {
+   "fetched_at": "2026-11-29T18:16:00Z",
+   "snapshot": "snapshots/upland-hearth-electronics.txt",
+   "status": 200
+  },
+  "https://www.upland-hill-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-28T14:48:00Z",
+   "snapshot": null,
+   "status": 404
+  },
+  "https://www.upland-mill-department-store.example/help/returns": {
+   "fetched_at": "2026-11-29T15:07:00Z",
+   "snapshot": "snapshots/upland-mill-department-store.txt",
+   "status": 200
+  },
+  "https://www.vale-point-department-store.example/help/returns": {
+   "fetched_at": "2026-11-28T17:45:00Z",
+   "snapshot": "snapshots/vale-point-department-store.txt",
+   "status": 200
+  },
+  "https://www.verdant-crest-apparel.example/help/returns": {
+   "fetched_at": "2026-11-28T14:00:00Z",
+   "snapshot": "snapshots/verdant-crest-apparel.txt",
+   "status": 200
+  },
+  "https://www.verdant-gate-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-30T16:14:00Z",
+   "snapshot": "snapshots/verdant-gate-outfitters.txt",
+   "status": 200
+  },
+  "https://www.willow-row-department-store.example/help/returns": {
+   "fetched_at": "2026-11-30T16:38:00Z",
+   "snapshot": null,
+   "status": "timeout"
+  },
+  "https://www.willow-stone-beauty.example/help/returns": {
+   "fetched_at": "2026-11-28T17:45:00Z",
+   "snapshot": "snapshots/willow-stone-beauty.txt",
+   "status": 200
+  },
+  "https://www.willow-trail-beauty.example/help/returns": {
+   "fetched_at": "2026-11-30T19:59:00Z",
+   "snapshot": "snapshots/willow-trail-beauty.txt",
+   "status": 200
+  },
+  "https://www.wren-crest-emporium.example/help/returns": {
+   "fetched_at": "2026-11-28T14:24:00Z",
+   "snapshot": "snapshots/wren-crest-emporium.txt",
+   "status": 200
+  },
+  "https://www.wren-lane-general-store.example/help/returns": {
+   "fetched_at": "2026-11-30T19:59:00Z",
+   "snapshot": "snapshots/wren-lane-general-store.txt",
+   "status": 200
+  },
+  "https://www.wren-meadow-pantry.example/help/returns": {
+   "fetched_at": "2026-11-28T14:54:00Z",
+   "snapshot": "snapshots/wren-meadow-pantry.txt",
+   "status": 200
+  },
+  "https://www.yarrow-bay-pantry.example/help/returns": {
+   "fetched_at": "2026-11-30T16:50:00Z",
+   "snapshot": "snapshots/yarrow-bay-pantry.txt",
+   "status": 200
+  },
+  "https://www.yarrow-gate-books.example/help/returns": {
+   "fetched_at": "2026-11-30T19:17:00Z",
+   "snapshot": "snapshots/yarrow-gate-books.txt",
+   "status": 200
+  },
+  "https://www.yarrow-grove-furnishings.example/help/returns": {
+   "fetched_at": "2026-11-28T14:06:00Z",
+   "snapshot": "snapshots/yarrow-grove-furnishings.txt",
+   "status": 200
+  },
+  "https://www.yarrow-peak-electronics.example/help/returns": {
+   "fetched_at": "2026-11-28T14:48:00Z",
+   "snapshot": "snapshots/yarrow-peak-electronics.txt",
+   "status": 200
+  },
+  "https://www.yarrow-spring-living.example/help/returns": {
+   "fetched_at": "2026-11-28T14:24:00Z",
+   "snapshot": "snapshots/yarrow-spring-living.txt",
+   "status": 200
+  },
+  "https://www.zephyr-grove-emporium.example/help/returns": {
+   "fetched_at": "2026-11-30T16:56:00Z",
+   "snapshot": "snapshots/zephyr-grove-emporium.txt",
+   "status": 200
+  },
+  "https://www.zephyr-mill-outfitters.example/help/returns": {
+   "fetched_at": "2026-11-28T14:18:00Z",
+   "snapshot": "snapshots/zephyr-mill-outfitters.txt",
+   "status": 200
+  }
+ },
+ "notice": "Simulated fetch outcomes for fictional pages; no network was used."
+}
